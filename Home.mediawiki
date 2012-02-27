@@ -163,9 +163,9 @@ This branch is kept as an exact copy of the original master branch of the origin
 ** [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
 * Candidates for rollback
 * Completed works
-** [[QRE-improve-FreeBSD | Improve FreeBSD support]]
-** [[QRE-CROSS-2011 | CROSS CVEs 2011-3323 through 2011-3327]]
-** [[QRE-bgpd-bug548 | BGP update-source address (BZ#548) by David Lamparter]]
-** [[QRE-MP-BGP-Balaji | Multi-Protocol extensions for BGP(MULTICAST) [RFC 2858] - G Balaji]]
-** [[QRE-ND-RA | IPv6 ND RA improvements]]
-** [[QRE-isisd-assorted | isisd - assorted patches]]
+** [[Improve-FreeBSD-support | Improve FreeBSD support]]
+** [[CROSS-CVEs-2011-3323-through-2011-3327 | CROSS CVEs 2011-3323 through 2011-3327]]
+** [[BGP-update-source-address-(BZ%23548)-by-David-Lamparter | BGP update-source address (BZ#548) by David Lamparter]]
+** [[Multi-Protocol-extensions-for-BGP(MULTICAST)-[RFC-2858]---G-Balaji | Multi-Protocol extensions for BGP(MULTICAST) [RFC 2858] - G Balaji]]
+** [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]]
+** [[isisd---assorted-patches | isisd - assorted patches]]
