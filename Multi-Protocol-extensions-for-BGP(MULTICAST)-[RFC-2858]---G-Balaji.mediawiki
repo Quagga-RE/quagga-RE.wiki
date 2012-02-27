@@ -1,0 +1,58 @@
+https://github.com/balajig/quagga-devel
+{| border=1
+|+ mapping of commits
+! summary
+! github
+! RE-testing-0.99
+! RE-stable-0.99
+! master
+|-
+| bgpd: IPv4 MP-BGP Routes addition and deletion
+| cf0f082
+| d0d737d
+| 5354cc5
+| 5a616c0
+|-
+| zebra: IPv4 MP-BGP Routes addition and deletion
+| fa9ea22
+| 3df1589
+| 513b6e6
+| cddf391
+|-
+| bgpd: IPv6 MP-BGP Routes addition and deletion
+| 51d8eba
+| 901198f
+| e022e1c
+| c7ec179
+|-
+| zebra: IPv6 MP-BGP Routes addition and deletion
+| 62fb340
+| 9fa4fd2
+| 68a747b
+| f768f36
+|-
+| bgpd: Addition of ipv6 network command in the multicast address family mode.
+| 6d2e848
+| dc54e55
+| 6a5988d
+| 73bfe0b
+|-
+| zebra: Removal of the following warning messages
+| N/A
+| af50391
+| 925a6d1
+| cb32fd6
+|-
+| zebra: fix recent MP-BGP commits for FreeBSD
+| N/A
+| 05d6753
+| 621d8c2
+| 6eac79a
+|-
+| fix zebra protocol after MP-BGP changes
+| N/A
+| a5f9fbd
+| 882d842
+| b4e45f6
+|-
+|}
