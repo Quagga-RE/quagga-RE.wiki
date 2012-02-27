@@ -1,0 +1,43 @@
+Ready, tested, published.
+{| border=1
+|+ mapping of commits
+! quagga-dev ID
+! summary
+! RE-testing-0.99 commit
+! master commit
+|-
+|
+| bgpd: CVE-2011-3327 (ext. comm. buffer overflow)
+| a19a5b8503d20e26d0349a9a62429b7a4fc3eb91
+| 94431dbc753171b48b5c6806af97fd690813b00a
+|-
+|
+| ospfd: CVE-2011-3326 (uknown LSA type segfault)
+| f59596da06f9ee019a2ce02b911a2748ff4d2e41
+| 6b161fc12a15aba8824c84d1eb38e529aaf70769
+|-
+|
+| ospfd: CVE-2011-3325 part 1 (OSPF header underrun)
+| 1b867e3edc16677b2122fe10d7776d96d5866ce2
+| 61ab0301606053192f45c188bc48afc837518770
+|-
+|
+| ospfd: CVE-2011-3325 part 2 (OSPF pkt type segv)
+| af914e677c15eed5e4388a590aa4a889bea86869
+| 717750433839762d23a5f8d88fe0b4d57c8d490a
+|-
+|
+| ospf6d: CVE-2011-3324 (DD LSA assertion)
+| 0fdc52aca030b4ed4b24888a919ad715e84e0090
+| 09395e2a0e93b2cf4258cb1de91887948796bb68
+|-
+|
+| ospf6d: CVE-2011-3323 (fortify packet reception)
+| 68156e23d78029ba4f24268acd6da5ef27d89644
+| abc7ef44ca05493500865ce81f7b84f5c4eb6594
+|-
+| 8871
+| ospfd: fix regression in recent commit
+| 56a2308b40ad47dd576edd17f4955277ac32fdc8
+| 3aad46bdaa0a2700e43252904b9481750c8cb45d
+|}
