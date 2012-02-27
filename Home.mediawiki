@@ -155,8 +155,8 @@ This branch is kept as an exact copy of the original master branch of the origin
 ** [[QRE-bgpd-Google-multipath | Google multipath BGP]]
 ** Google IS-IS contributions (mapping of commits still unclear)
 * Works in progress
-** [[QRE-converge-master-17-18 | master branch between b729294c8c5c6f2af8ddf6cfbea2374b6faabe9d and 0.99.18]]
-** [[QRE-converge-master-18-19 | master branch between 0.99.18 and 0.99.19]]
+** [[master-branch-between-b729294-and-0.99.18 | master branch between b729294 and 0.99.18]]
+** [[master-branch-between-0.99.18-and-0.99.19 | master branch between 0.99.18 and 0.99.19]]
 ** [[QRE-ospfd-redistribute | ospfd - redistribute maximum-prefix support]]
 ** [[QRE-bgpd-UPDATE-RFC | bgpd - RFC compliance WRT received UPDATE attributes]]
 ** [[QRE-Babel | Babel protocol daemon]]
