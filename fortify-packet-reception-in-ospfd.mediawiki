@@ -1,0 +1,52 @@
+{| border=1
+|+ mapping of commits
+! summary
+! RE-testing-0.99
+! RE-stable-0.99
+! master
+|-
+| ospfd: use LOOKUP() for ospf_packet_type_str
+| 95f09bb
+| 
+| 
+|-
+| ospfd: fix ospf_packet_add_top() to use LOOKUP()
+| dad9b68
+| 
+| 
+|-
+| ospfd: introduce ospf_packet_minlen[] (BZ#705)
+| e4e3f3e
+| 
+| 
+|-
+| ospfd: review ospf_check_auth()
+| 72ba2f5
+| 
+| 
+|-
+| ospfd: review ospf_check_md5_digest()
+| 0dc0752
+| 
+| 
+|-
+| ospfd: introduce ospf_lsa_minlen[] (BZ#705)
+| c2397dc
+| 
+| 
+|-
+| ospfd: fix packet length check for auth/LLS cases
+| 8c0ac03
+| 
+| 
+|-
+| ospfd: introduce ospf_auth_type_str[]
+| 0586be6
+| 
+| 
+|-
+| ospfd: bring ospf_check_auth() into focus
+| 8824a0b
+| 
+| 
+|}
