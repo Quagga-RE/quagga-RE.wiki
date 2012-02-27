@@ -159,7 +159,6 @@ This branch is kept as an exact copy of the original master branch of the origin
 ** [[master-branch-between-0.99.18-and-0.99.19 | master branch between 0.99.18 and 0.99.19]]
 ** [[ospfd---redistribute-maximum-prefix-support | ospfd - redistribute maximum-prefix support]]
 ** [[bgpd---RFC-compliance-WRT-received-UPDATE-attributes | bgpd - RFC compliance WRT received UPDATE attributes]]
-** [[Babel-protocol-daemon | Babel protocol daemon]]
 ** [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
 * Candidates for rollback
 * Completed works
@@ -169,3 +168,4 @@ This branch is kept as an exact copy of the original master branch of the origin
 ** [[Multi-Protocol-extensions-for-BGP(MULTICAST)-[RFC-2858]---G-Balaji | Multi-Protocol extensions for BGP(MULTICAST) [RFC 2858] - G Balaji]]
 ** [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]]
 ** [[isisd---assorted-patches | isisd - assorted patches]]
+** [[Babel-protocol-daemon | Babel protocol daemon]]
