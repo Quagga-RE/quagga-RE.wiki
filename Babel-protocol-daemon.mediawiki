@@ -1,347 +1,71 @@
-{| border=1
-|+ mapping of commits
-! summary
-! RE-testing-0.99
-! RE-stable-0.99
-! master
-|-
-| babeld initial import, for Babel routing protocol.
-| d30b3c8
-| 
-| 
-|-
-| babeld: clean kernel_zebra (old functions, fields...).
-| 89fe5f0
-| 
-| 
-|-
-| babeld: address FreeBSD "struct route" issue
-| 77dfc02
-| 
-| 
-|-
-| babeld: address some compilation warnings
-| e97660a
-| 
-| 
-|-
-| babeld: address some other compilation warnings.
-| 6f51782
-| 
-| 
-|-
-| babeld: fix bug concerning pidfile.
-| 90aed99
-| 
-| 
-|-
-| babeld: address remaining -Wcast-qual warnings
-| 29d961c
-| 
-| 
-|-
-| lib: update proto_redistnum() for Babel
-| 827fc1f
-| 
-| 
-|-
-| babeld: bring babel_usage() into focus
-| 182f272
-| 
-| 
-|-
-| babeld: add handling of "-z" cmdline arg
-| 7840185
-| 
-| 
-|-
-| babeld: implement "show babel interface" command
-| 6651b90
-| 
-| 
-|-
-| babeld: change fprintf(stderr) in term of zlog_err.
-| ebf2dcd
-| 
-| 
-|-
-| babeld: avoid segfault (bug 706).
-| c111302
-| 
-| 
-|-
-| babeld: add command: "show_babel_neighbour".
-| e3a09fe
-| 
-| 
-|-
-| babeld: add command: "show_babel_database".
-| acf0506
-| 
-| 
-|-
-| babeld: add command: "show_babel_running_config".
-| f367f14
-| 
-| 
-|-
-| babeld: use zlog_debug instead of do_debugf, for debugf.
-| 2ba58f8
-| 
-| 
-|-
-| babeld: place the babel-state file in the quagga vars directory.
-| 5060b88
-| 
-| 
-|-
-| babeld: fix commands informations messages.
-| d7d46e2
-| 
-| 
-|-
-| memory: install babel memory informations.
-| 39d6c0a
-| 
-| 
-|-
-| babeld: remove useless variable, make local another.
-| a883d63
-| 
-| 
-|-
-| babeld: add command (config) to set debug flags.
-| fced3bd
-| 
-| 
-|-
-| babeld: fix bug due to v4mapped addresses.
-| 4c8b0c3
-| 
-| 
-|-
-| babeld: change the modify route system.
-| ebe42d2
-| 
-| 
-|-
-| babeld: add MP-specific zclient API fix
-| f05fecd
-| 
-| 
-|-
-| vtysh: fix regexp for install_element() in babeld
-| 10a1705
-| 
-| 
-|-
-| babeld: remove unused variable.
-| d387956
-| 
-| 
-|-
-| babeld: babelz merge.
-| ce7edd8
-| 
-| 
-|-
-| babeld: Replace redistribution strings with route_types.h defines.
-| baaa9a5
-| 
-| 
-|-
-| babeld: "return CMD_SUCCESS" was missing for command 'no debug'.
-| d50b8a7
-| 
-| 
-|-
-| babeld: fix eui64 features.
-| 4657c85
-| 
-| 
-|-
-| babeld: state-file was loaded too early. Initial seqno too.
-| 94a132b
-| 
-| 
-|-
-| babeld: fix interface bug, simplify code.
-| d113f0e
-| 
-| 
-|-
-| babeld: Replace the babeld.conf.sample file by one that actually works.
-| 867d5d5
-| 
-| 
-|-
-| vtysh: Vtysh support for babeld.
-| 8bfb3d8
-| 
-| 
-|-
-| babeld: Fix typo in hello interval command.
-| f3341f4
-| 
-| 
-|-
-| babeld: Error handling and tweaks for babeld commands.
-| 8301717
-| 
-| 
-|-
-| babeld: Indentation fix.
-| c3d60dd
-| 
-| 
-|-
-| doc: Document babeld.
-| 1a330df
-| 
-| 
-|-
-| doc: fix typo in babeld.
-| 5975c38
-| 
-| 
-|-
-| babeld: remove some unused functions' arguments.
-| 11f5e70
-| 
-| 
-|-
-| babeld: Don't use an ifindex when installing IPv4 routes.
-| 752053a
-| 
-| 
-|-
-| babeld: Use quagga_gettime.
-| 459e547
-| 
-| 
-|-
-| zebra: Display uptime of Babel routes in show ip[v6] route.
-| 13d87f0
-| 
-| 
-|-
-| babeld: refactor filtering stubs.
-| e057865
-| 
-| 
-|-
-| babeld: Add support for blackhole routes.
-| 5dcbc04
-| 
-| 
-|-
-| ripngd: Replace redistribution strings with route_types.h defines.
-| cd603da
-| 
-| 
-|-
-| ripd: add babel for redistribution.
-| 5af2393
-| 
-| 
-|-
-| babeld: fix wire{d,less} commands name.
-| 81f585d
-| 
-| 
-|-
-| babeld: dismiss babel_redistribute_unset()
-| b94704d
-| 
-| 
-|-
-| Resynchronise with babeld-1.3.1.
-| 13f88f3
-| 
-| 
-|-
-| babeld: remove port and group setting commands.
-| 837bc5d
-| 
-| 
-|-
-| babeld: vty commands (hello-interval, update-interval, resend-delay).
-| 2721919
-| 
-| 
-|-
-| babeld: display update-interval and resend-delay in show commands"
-| 9a5eb10
-| 
-| 
-|-
-| doc: fix Makefile dependencies for babeld.
-| a27d2df
-| 
-| 
-|-
-| doc: update babeld documentation.
-| b1bb79b
-| 
-| 
-|-
-| doc: fix typo.
-| 2c2926e
-| 
-| 
-|-
-| Remove dead variable reboot_time.
-| 5e526ce
-| 
-| 
-|-
-| babeld: justify "running-config" meaning in CLI
-| 4d293d9
-| 
-| 
-|-
-| babeld: drive interface_config_write() forward
-| d61c732
-| 
-| 
-|-
-| babeld: remove remains of standalone babeld's configuration code.
-| 46457cd
-| 
-| 
-|-
-| babeld: fix documentation.
-| 13d77dd
-| 
-| 
-|-
-| babeld: more helpful sample conf file.
-| 1df80a6
-| 
-| 
-|-
-| babeld: set interface flags eagerly, not at interface up.
-| 68f6de2
-| 
-| 
-|-
-| babeld: fix typo in kernel_route_add_v6.
-| a96cb3c
-| 
-| 
-|-
-| babeld: consolidate zebra interface into fewer functions.
-| 170bc9f
-| 
-| 
-|-
-| babeld: 3 more timing statements in config text
-| 25892b3
-| 
-| 
-|-
-| babeld: remove "parasitic" mode. 
-| 41ff722
-| 
-| 
-|}
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+
+a526e05        d30b3c8         babeld initial import, for Babel routing protocol.
+9cbdd2c        89fe5f0         babeld: clean kernel_zebra (old functions, fields...).
+c21c59b        77dfc02         babeld: address FreeBSD "struct route" issue
+7fd696d        e97660a         babeld: address some compilation warnings
+6a6a0e8        6f51782         babeld: address some other compilation warnings.
+3002568        90aed99         babeld: fix bug concerning pidfile.
+e783abe        29d961c         babeld: address remaining -Wcast-qual warnings
+58f0f2c        827fc1f         lib: update proto_redistnum() for Babel
+1502abe        182f272         babeld: bring babel_usage() into focus
+0686db6        7840185         babeld: add handling of "-z" cmdline arg
+8498595        6651b90         babeld: implement "show babel interface" command
+5af7856        ebf2dcd         babeld: change fprintf(stderr) in term of zlog_err.
+88ec8f5        c111302         babeld: avoid segfault (bug 706).
+ab30f3e        e3a09fe         babeld: add command: "show_babel_neighbour".
+651899d        acf0506         babeld: add command: "show_babel_database".
+8705b8f        f367f14         babeld: add command: "show_babel_running_config".
+bb74b69        2ba58f8         babeld: use zlog_debug instead of do_debugf, for debugf.
+e90d644        5060b88         babeld: place the babel-state file in the quagga vars directory.
+4395e1e        d7d46e2         babeld: fix commands informations messages.
+1edb162        39d6c0a         memory: install babel memory informations.
+e42c9d8        a883d63         babeld: remove useless variable, make local another.
+c983083        fced3bd         babeld: add command (config) to set debug flags.
+53f4c0d        4c8b0c3         babeld: fix bug due to v4mapped addresses.
+1ab104d        ebe42d2         babeld: change the modify route system.
+027a320        f05fecd         babeld: add MP-specific zclient API fix
+879b1f0        10a1705         vtysh: fix regexp for install_element() in babeld
+d4ab988        d387956         babeld: remove unused variable.
+55378ac        ce7edd8         babeld: babelz merge.
+4f662d1        baaa9a5         babeld: Replace redistribution strings with route_types.h defines.
+e14553b        d50b8a7         babeld: "return CMD_SUCCESS" was missing for command 'no debug'.
+166bc84        4657c85         babeld: fix eui64 features.
+b0a5043        94a132b         babeld: state-file was loaded too early. Initial seqno too.
+259d5ac        d113f0e         babeld: fix interface bug, simplify code.
+47753b2        867d5d5         babeld: Replace the babeld.conf.sample file by one that actually works.
+2541bea        8bfb3d8         vtysh: Vtysh support for babeld.
+5130de8        f3341f4         babeld: Fix typo in hello interval command.
+99d9c51        8301717         babeld: Error handling and tweaks for babeld commands.
+b5ed746        c3d60dd         babeld: Indentation fix.
+b2e08ef        1a330df         doc: Document babeld.
+95717ca        5975c38         doc: fix typo in babeld.
+961e02a        11f5e70         babeld: remove some unused functions' arguments.
+730fa6e        752053a         babeld: Don't use an ifindex when installing IPv4 routes.
+31b3bdc        459e547         babeld: Use quagga_gettime.
+2134c63        13d87f0         zebra: Display uptime of Babel routes in show ip[v6] route.
+6182363        e057865         babeld: refactor filtering stubs.
+a1da382        5dcbc04         babeld: Add support for blackhole routes.
+0eda0c3        cd603da         ripngd: Replace redistribution strings with route_types.h defines.
+421e108        5af2393         ripd: add babel for redistribution.
+8c28e09        81f585d         babeld: fix wire{d,less} commands name.
+02505da        b94704d         babeld: dismiss babel_redistribute_unset()
+ec1d325        13f88f3         Resynchronise with babeld-1.3.1.
+365e2bd        837bc5d         babeld: remove port and group setting commands.
+e5a619f        2721919         babeld: vty commands (hello-interval, update-interval, resend-delay).
+a3ba194        9a5eb10         babeld: display update-interval and resend-delay in show commands"
+2e74912        a27d2df         doc: fix Makefile dependencies for babeld.
+302a0d0        b1bb79b         doc: update babeld documentation.
+d49da14        2c2926e         doc: fix typo.
+91fb7d8        5e526ce         Remove dead variable reboot_time.
+4646d89        4d293d9         babeld: justify "running-config" meaning in CLI
+91ae939        d61c732         babeld: drive interface_config_write() forward
+fcd08c0        46457cd         babeld: remove remains of standalone babeld's configuration code.
+b2f2f42        13d77dd         babeld: fix documentation.
+c88a00d        1df80a6         babeld: more helpful sample conf file.
+373e807        68f6de2         babeld: set interface flags eagerly, not at interface up.
+79c7380        a96cb3c         babeld: fix typo in kernel_route_add_v6.
+87763c9        170bc9f         babeld: consolidate zebra interface into fewer functions.
+3d54137        25892b3         babeld: 3 more timing statements in config text
+f5b938c        41ff722         babeld: remove "parasitic" mode.</pre>
