@@ -1,0 +1,158 @@
+{| border=1
+|+ mapping of commits
+! quagga-dev ID
+! bug ID
+! summary
+! master commit
+! RE-testing-0.99 commit
+|-
+|
+|
+| bgpd: New show commands for improved view and address family support
+| 95cbbd2ace2f88019a7a54e67b4b12aaeda177f7
+|
+|-
+|
+|
+| bgpd: "Intern" communities in route maps
+| reverted
+|
+|-
+|
+|
+| bgpd: leave peer socket in non-blocking mode (mostly)
+| 35398589cf1293956dfefb5096aa5284c72a696f
+|
+|-
+|
+|
+| lib: add TCP_CORK wrapper
+| 58192df7746231fbc82e248b5ddfc7cab95ab1e7
+|
+|-
+|
+|
+| bgpd: enable TCP corking
+| eac5702d06ee574e9e155c4e60c251e525dc4149
+|
+|-
+|
+|
+| build: change sense of opaque-{lsa,te} enable args to enable by default
+| 36de261b57eab7a7539fb6527a1f02f3898cbafd
+|
+|-
+|
+|
+| ospfd: Compile fix for opaque support
+| d71ea65270408a45e4bec036671ec73b24b994b4
+| 41ff7e5b3785a4e57259ce718f4ff00cd8983850
+|-
+|
+|
+| bgpd: attribute jhash call should use a standard interface to in6_addr data
+| 98e30f5db6dea65a5d6a176065cd0b60eb7bb001
+|
+|-
+|
+| 637
+| lib: fix more format warnings
+| fc95186c30884c96543aecfc56cfe5b08774525b
+| aad356a49d6b00590b21751ea560c54f321c73c9
+|-
+|
+|
+| bgpd: Fix compile failure if IPv6 build was disabled.
+| 3bde17f1af635c9ca19df0b3516cb8ad0376e6d3
+| a8b79422aadf5dc821af6699e468379002cc61f9
+|-
+|
+|
+| bgpd: RFC 5082 Generalized TTL Security Mechanism support
+| fa411a212b55bba650d68fd0456686f3e47b7395
+|
+|-
+|
+|
+| bgpd: Cleanups & fixes for minttl / GTSM
+| 89b6d1f8e2759cc38bc768067abe3a296d93f454
+|
+|-
+|
+|
+| lib: Add support for IPv6 ttl security
+| d876bdf4a84f40ac3f9bec8d5040858b3725db3e
+|
+|-
+|
+|
+| build: treat opaque-lsa default correctly for ospfapi
+| 0d51c7ef830c3930bb0d7207d93f26bcb8cee455
+|
+|-
+|
+|
+| bgpd: refine the setting up of GTSM
+| f5a4827db60545309d0ee378b85acac56cf7837a
+|
+|-
+|
+|
+| bgpd: Fix merge error in jhash commit
+| 31d0f1b3c64903d56a47caebf887067d222c7cd6
+|
+|-
+|
+|
+| doc: Add dependency for quagga.pdf make target
+| 7015b8a24965ce144296a791be816dc9bbeb477a
+| f5adb87707ed3c8083db9afa5c83743dd1e0cb8d
+|-
+|
+|
+| bgpd: fix memory leak when deleting a community
+| 604a9b43dd68a087ca5a4ac2cae19eb17591ba5f
+|
+|-
+|
+|
+| ospf6d: fix crash if zebra_interface_state_read can't find interface
+| 57c4f4f45b7a3c327f274272afe43893e10008e1
+|
+|-
+|
+|
+| ospf: Fix OSPF API and ospf-te LSA refreshers to match recent API change
+| 072990e22e66ed9a15261b70658dc4a8801975b5
+|
+|-
+|
+|
+| bgpd: trivial format / warning fixes
+| fdbc8e77c88f751924299d0bc752371d5cc31116
+|
+|-
+|
+|
+| zebra: trivial warning fix
+| 8dd1a8daae0b15065d54c46f82d44d21aa7a2320
+| 30a241e5969c60907506bdae5a6688f3ee125559
+|-
+|
+|
+| ospf6d: copy "mtu-ignore" option from ospfd
+| d42306d98fa327eb0ea6094cc6d6ae9202a07475
+|
+|-
+|
+|
+| Omit --opaque-lsa from build (now default).
+| fe0a1a45c31f4ce8c15041cd213de4b6ac9f76a1
+|
+|-
+|
+|
+| fix typo
+| 7e924e11a965fc1053a16945ace10c9bd1d868f8
+| f8105153c692fbf2af184934022f5eb0c7f2b835
+|}
