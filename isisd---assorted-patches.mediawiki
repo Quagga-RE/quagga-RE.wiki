@@ -1,0 +1,67 @@
+A number of patches come from Fritz Reichmann and Peter Szilagyi. The most straightforward ones are already in RE-testing, the rest is lacking someone confirming that the result works fine.
+<b>This patchset has been accepted untested.</b>
+{| border=1
+|+ mapping of commits
+! quagga-dev ID
+! bugzilla ID
+! summary
+! RE-testing-0.99
+! RE-stable-0.99
+! master
+|-
+| 8784
+| 536
+| fix crash on "no router isis"
+| c99fd42
+| d0d2997
+| 5574999
+|-
+| 8780
+| 539
+| raise hello rate for DIS
+| 5bbf051
+| 4e60f63
+| 8998075
+|-
+| 8776
+|
+| include hash.h, not hash.c
+| 24b7ef5
+| a7c21ec
+| 306ca83
+|-
+| 8778
+|
+| fix circuit state machine
+| d83bf5a
+| 8591502
+| 7fd6cd8
+|-
+| 8782
+|
+| send proper LSP after DIS election
+| 30a7558
+| 0cf3d6a
+| 907fd95
+|-
+| 8781
+|
+| fix wrong next-hops from SPF
+| dfafeae
+| de74197
+| d034aa0
+|-
+| 8779
+| 544
+| unexpected kernel routing table
+| b775c38
+| 57883f1
+| c25eaff
+|-
+| 8783
+|
+| implement MD5 circuit authentication
+| 9632e3e
+| a5029ed
+| e6b03b7
+|}
