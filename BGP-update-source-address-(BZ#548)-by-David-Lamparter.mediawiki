@@ -1,0 +1,26 @@
+{| border=1
+|+ mapping of commits
+! summary
+! sre_fixes/dl_bug-537 commit
+! RE-testing-0.99 commit
+! RE-stable-0.99 commit
+! master commit
+|-
+| lib: prefix2sockunion, prefix_common_bits helper functions
+| 1a3ca47207f4e28ca451fea692b25f8ade2e9574
+| 03eb208
+| 188506f
+| 17e5206
+|-
+| bgpd: fix update-source for IPv6
+| d1284c8cd5dea48b98aedaf00483d72d52e4afee
+| ab223c2
+| 5d3c53b
+| 1727d2e
+|-
+| bgpd: remove unused function bgp_bind_address
+| 844517baf4479cabf8d95cbd19c471876725fd4f
+| d60148e
+| d9ddd57
+| 2fbd6f5
+|}
