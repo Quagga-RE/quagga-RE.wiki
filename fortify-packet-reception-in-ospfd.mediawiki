@@ -1,13 +1,13 @@
 <pre>
-RE-testing-0.99 summary
-95f09bb         ospfd: use LOOKUP() for ospf_packet_type_str
-dad9b68         ospfd: fix ospf_packet_add_top() to use LOOKUP()
-e4e3f3e         ospfd: introduce ospf_packet_minlen[] (BZ#705)
-72ba2f5         ospfd: review ospf_check_auth()
-0dc0752         ospfd: review ospf_check_md5_digest()
-c2397dc         ospfd: introduce ospf_lsa_minlen[] (BZ#705)
-8c0ac03         ospfd: fix packet length check for auth/LLS cases
-0586be6         ospfd: introduce ospf_auth_type_str[]
-8824a0b         ospfd: bring ospf_check_auth() into focus
-f66557b         ospfd: reduce ospf_verify_header()
+RE-stable-0.99 RE-testing-0.99 summary
+               95f09bb         ospfd: use LOOKUP() for ospf_packet_type_str
+               dad9b68         ospfd: fix ospf_packet_add_top() to use LOOKUP()
+               e4e3f3e         ospfd: introduce ospf_packet_minlen[] (BZ#705)
+               72ba2f5         ospfd: review ospf_check_auth()
+               0dc0752         ospfd: review ospf_check_md5_digest()
+               c2397dc         ospfd: introduce ospf_lsa_minlen[] (BZ#705)
+               8c0ac03         ospfd: fix packet length check for auth/LLS cases
+               0586be6         ospfd: introduce ospf_auth_type_str[]
+               8824a0b         ospfd: bring ospf_check_auth() into focus
+               f66557b         ospfd: reduce ospf_verify_header()
 </pre>
