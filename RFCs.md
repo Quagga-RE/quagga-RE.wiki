@@ -50,4 +50,5 @@
 * [RFC4191: Default Router Preferences and More-Specific Routes](http://tools.ietf.org/html/rfc4191)
 * [RFC4584: Extension to Sockets API for Mobile IPv6](http://tools.ietf.org/html/rfc4584)
 * [RFC4861: Neighbor Discovery for IP version 6 (IPv6)](http://tools.ietf.org/html/rfc4861)
+* [RFC6106: IPv6 Router Advertisement Options for DNS Configuration](http://tools.ietf.org/html/rfc6106)
 * [RFC6275: Mobility Support in IPv6](http://tools.ietf.org/html/rfc6275)
