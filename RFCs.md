@@ -3,6 +3,10 @@
 * [RFC2082: RIP-2 MD5 authentication](http://tools.ietf.org/html/rfc2082)
 * [RFC1722: RIP version 2 protocol applicability statement](http://tools.ietf.org/html/rfc1722)
 
+## RIPng
+* [**RFC2080: RIPng for IPv6**](http://tools.ietf.org/html/rfc2080)
+* [RFC2080: RIPng Protocol Applicability Statement](http://tools.ietf.org/html/rfc2081)
+
 ## OSPF-2
 * [RFC1245: OSPF protocol analysis](http://tools.ietf.org/html/rfc1245)
 * [RFC1246: Experience with the OSPF protocol](http://tools.ietf.org/html/rfc1246)
@@ -15,8 +19,12 @@
 * [RFC3137: OSPF stub router advertisement](http://tools.ietf.org/html/rfc3137)
 * [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
 
+## OSPF-3
+* [**RFC5340: OSPF for IPv6**](http://tools.ietf.org/html/rfc5340)
+* [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
+
 ## IS-IS
-* [ISO/IEC 10589:2002](http://standards.iso.org/ittf/PubliclyAvailableStandards/c030932_ISO_IEC_10589_2002%28E%29.zip)
+* [**ISO/IEC 10589:2002**](http://standards.iso.org/ittf/PubliclyAvailableStandards/c030932_ISO_IEC_10589_2002%28E%29.zip)
 
 ## BGP-4
 * [RFC1265: BGP protocol alalysis](http://tools.ietf.org/html/rfc1265)
@@ -29,11 +37,13 @@
 * [RFC1997: BGP communities attribute](http://tools.ietf.org/html/rfc1997)
 * [RFC1998: An application of the BGP community attribute in multi-home routing](http://tools.ietf.org/html/rfc1998)
 * [RFC2270: using a dedicated AS for sites homed to a single provider](http://tools.ietf.org/html/rfc2270)
-* [**RFC4456: BGP route reflection - an alternative to full mesh IBGP**](http://tools.ietf.org/html/rfc4456)
+* [RFC4456: BGP route reflection - an alternative to full mesh IBGP](http://tools.ietf.org/html/rfc4456)
 * [RFC3221: Commentary on inter-domain routing in the Internet](http://tools.ietf.org/html/rfc3221)
 
-## Multicast
+## Babel
+* [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
 
+## Multicast
 * [RFC1112: Host extensions for ip multicasting](http://tools.ietf.org/html/rfc1112)
 * [RFC3376: Internet group management protocol, version 3](http://tools.ietf.org/html/rfc3376)
 * [RFC2365: Administratively scoped IP multicast](http://tools.ietf.org/html/rfc2365)
@@ -45,7 +55,6 @@
 * [RFC3171: IANA guidelines for IPv4 multicast address assignments](http://tools.ietf.org/html/rfc3171)
 
 ## IPv6
-
 * [RFC2462: IPv6 Stateless Address Autoconfiguration](http://tools.ietf.org/html/rfc2462)
 * [RFC4191: Default Router Preferences and More-Specific Routes](http://tools.ietf.org/html/rfc4191)
 * [RFC4584: Extension to Sockets API for Mobile IPv6](http://tools.ietf.org/html/rfc4584)
