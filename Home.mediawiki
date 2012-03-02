@@ -26,7 +26,7 @@ QRE is expected to produce 2-3 versions during year 2011, which will be named 0.
 |-
 | RE-0.99.17.4
 | 2011-09-26
-| Address VU#668534
+| * Address [[CROSS-CVEs-2011-3323-through-2011-3327 | VU#668534]]
 |-
 | RE-0.99.17.5
 | 2011-09-29
@@ -40,7 +40,7 @@ Release 0.99.17.6 fixes the following bugs:
 * #350 nexthop-local unchanged in BGP
 * #480 detect inactive interfaces in ND RA
 * #487 connected route management
-* #548 IPv6 update-source in BGP
+* [[BGP-update-source-address-(bug-548)-by-David-Lamparter | #548 IPv6 update-source in BGP]]
 * #622 fix crash in "bgpd --dry-run"
 * #674, #677, #680 improved BGP attribute flag checks
 * #685 verbose LSA checksum error message
@@ -60,16 +60,16 @@ Some of the other improvements, which have no associated bug ID, are:
 | RE-0.99.17.7
 | planned
 |
-* MP-BGP patchset
-* ospfd: redistribute maximum-prefixes
+* [[Multi-Protocol-extensions-for-BGP(MULTICAST)-[RFC-2858]---G-Balaji | MP-BGP patchset]]
+* [[ospfd---redistribute-maximum-prefix-support | ospfd: redistribute maximum-prefixes]]
 * more commits from master branch
-* IPv6 ND RA improvements
-* Babel protocol daemon
+* [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]]
+* [[Babel-protocol-daemon | Babel protocol daemon]]
 |-
 | RE-0.99.17.8
 | planned
 |
-* Google multipath BGP
+* [[bgpd-Google-multipath | Google multipath BGP]]
 * Chris Hall patches
 * more commits from master branch
 |}
