@@ -9,4 +9,5 @@ b68880c e8f42af         zebra: fix rdnss on NetBSD
         67c78a8         zebra: improve RFC compliance in RDNSS code
         dcbff0a         zebra: justify RDNSS CLI
         30e0998         zebra: justify RDNSS as a part of RFC6106
+        ede9ac2         zebra: refactor rtadv_rdnss_lifetime_fits()
 </pre>
