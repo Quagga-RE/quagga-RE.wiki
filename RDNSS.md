@@ -8,4 +8,5 @@ b68880c e8f42af         zebra: fix rdnss on NetBSD
         e9f1f25         zebra: dismiss a type cast in rtadv_config_write()
         67c78a8         zebra: improve RFC compliance in RDNSS code
         dcbff0a         zebra: justify RDNSS CLI
+        30e0998         zebra: justify RDNSS as a part of RFC6106
 </pre>
