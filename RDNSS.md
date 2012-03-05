@@ -1,6 +1,6 @@
 <pre>
 dn42    RE-testing-0.99 summary
-
++-----+ +-------------+ +------------------------------------------------------+
 244dc8d 1d35422         IPv6 Router Advertisement Option for RDNSS
 128021b 1ab92ae         extend IPv6 documention for RDNSS option
 adce15e 0b2ac5e         zebra: fix rtadv/rdnss vtysh breakage
