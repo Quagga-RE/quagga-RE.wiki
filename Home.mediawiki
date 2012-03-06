@@ -160,7 +160,7 @@ This branch is kept as an exact copy of the original master branch of the origin
 ** [[ospfd---redistribute-maximum-prefix-support | ospfd - redistribute maximum-prefix support]]
 ** [[bgpd---RFC-compliance-WRT-received-UPDATE-attributes | bgpd - RFC compliance WRT received UPDATE attributes]]
 ** [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
-** [[RDNSS]]
+** [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
 * Candidates for rollback
 * Completed works
 ** [[Improve-FreeBSD-support | Improve FreeBSD support]]
