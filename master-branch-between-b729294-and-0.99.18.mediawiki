@@ -1,324 +1,270 @@
 {| border=1
 |+ mapping of commits
-! quagga-dev ID
 ! bug ID
 ! summary
 ! master commit
 ! RE-testing-0.99 commit
 |-
 |
-|
 | bgpd: fix community-list error message spelling
 | b729294c8c5c6f2af8ddf6cfbea2374b6faabe9d
 | dfc1d5caacfe0346499f2eceff18d56af0b85e2f
 |-
-|
 |
 | bgpd: Simplify process queue init
 | 838bbde0426e562132d22fb11932ea413aebf928
 | 48238f2d01a4eb41513de4542c1553edaad63efe
 |-
 |
-|
 | lib: thread history funcname shouldn't be constant, it's freed
 | 8526100eebf9c56ff6fac2b80938b232bb687946
 | 281302940a39aca7adb204ba08db3a4fe42b37b1
 |-
-|
 |
 | '''(trouble, reverted)''' lib: Thread scheduler should be fair and not let events starve I/O and timers
 | 2613abe64fe48761d798942af8dc0ec90c804b22
 | 1345d84137663a2e10f5b79b363618ce547c8b6a
 |-
 |
-|
 | lib: Add a command to clear the thread CPU history data
 | e276eb82820eb92d221f183496e28da4ffe0fe68
 | 3344c4e72c3920cb354361207620128ac98cd843
 |-
-|
 |
 | lib: Make workqueue more conservative about ramping up
 | 3322055b392f20f4b97122a8034e479719e4b86d
 | fe58de667e4baee0ea39d208085e2c627b7db4ed
 |-
 |
-|
 | lib: prefix.c nano-optimisation
 | d358344759d85a965bbd767f4a994695f99b842e
 | e9e42170c63efcdb14b9389f481f2fa8fcb4092a
 |-
-|
 |
 | lib: Fix bug in prefix trie lookup
 | f8416810aad4cba6f622c6b3f9352abdd54cd01e
 | b7d62f2474cd707b4057df0e17fedfe17d1d1530
 |-
 |
-|
 | ospfd: Lower level of some common messages from info to debug
 | ec70497bc5eac732139c3d94987ecb6691557795
 | 999a305c89b12b8d059f118bf01556b9a6fd62b3
 |-
-|
 |
 | ospfd: ospf_if_free can leave dangling references on ISM events - cancel them
 | cfd670f3af25dfc34d5c06e30d21160e3dfb6421
 | 3e3b9bed397c09bafbfccffef50bcd6eb312bd36
 |-
 |
-|
 | ospfd: OSPF_MIN_LS_ARRIVAL compare should be >= to match ospf_flood
 | 2c9f8e36c4de4bb1412364b79c3a44881208266e
 | 5f5554bfebca5c97e7d5e23992c6d44c61617126
 |-
-|
 |
 | ospfd: interface code should leave  network_lsa_self alone
 | 8a81ee114a122966cb396d53dd8fcbda2eb619f5
 | fce6bb8f0e7240d130b38a50156ee35f49bc69ed
 |-
 |
-|
 | ospfd: fix lsa_refresh_walker unlock before use bug
 | 6634974d68b8cc78cdde1104636fe97d7e310845
 | 082df40054698ef61cb836a578768e30d0c418a7
 |-
-|
 |
 | ospfd: Fix various route_unlock discrepencies
 | e8f2226195e86f90f2409549ad8a8e5c8d64d23b
 | 0e94879ad2a7216a4ab7c1ea46378506f16a757a
 |-
 |
-|
 | ospfd: the maxage_lsa_remover should check whether it needs to yield the cpu
 | 94b6bfd28357dfa5a4f478b7393522816976c0b0
 | 69d50c3abdda346f590ec32ab0fdca527b03b2de
 |-
-|
 |
 | ospfd: Reset neighbour inactivity timer for any packet arrival
 | 57c5c6526df82970ca24293798d278862cf55106
 | 532eaad1150acd6e0a3a7a410f54c977a50a1330
 |-
 |
-|
 | ospfd: Prioritise hellos for sending by queueing to head of output buffer
 | aa276fd783f5cdbeefe22bf54109fe523a465e07
 | 84d2b5dc89f6fdd2f686c060c3f2f8d8a95b673f
 |-
-|
 |
 | ospfd: Remember network LSA sequence numbers across up/downs of an interface
 | 7eb5b47e54169ac0da40ed1a6760db5d5f915a4d
 | 8ec9a92ea9cbaa3e23c0ba327be9489c3ff9f5bb
 |-
 |
-|
 | ospfd: Unify router and network LSA refresh logic with general refresher
 | c363d3861b5384a31465a72ddc3b0f6ff007a95a
 | 80cfb63fb8f0837805dc124128e77b39b1b3d613
 |-
-|
 |
 | ospfd: Fix maxage/flush to not try flood twice, remember maxages for longer
 | 02d942c9d4afabf04bd781f0e1e5e8aa36945df2
 | a914da4ebfa60d931d63854be7dea38314c6f99b
 |-
 |
-|
 | ospfd: potential fix for router-id change assert on refresh cleanup patch
 | dfbd5176ea863e378999c03314dc42adfdd4e424
 | def871d0c7a4b65a7f813cdcf7bbc04a29692ccd
 |-
-|
 |
 | '''(trouble, fixed later)''' ospfd: Remove oi field from LSA, have network_lsa_refresh look up when needed
 | 4dd87df5af8a59174362e44f83df11f12457c8b4
 | a3395453803e8b71947ce915ae3a2a93f4fea2de
 |-
 |
-|
 | ospf6d: fix crash in SPF calculation
 | 403138e189c24f6867824c4eeb668d11564e1ca0
 | a1239bc50d26ce963352f8ddaa6c1382e437d286
 |-
-|
 |
 | bgpd: fix handling of "Unsupported Capability"
 | c7aa8abd8788c3607ad0131f02e892cf92221e40
 | bbccf41f8e5fb83831da81a339a578a3d5fc5f4a
 |-
 |
-|
 | bgpd: VTY string fixes for debug commands
 | 6e22b9017e1ae2ce61c383b1b2b63973207704ac
 | 16ac59798e0bafc5083ae4b3be2c3edd89a62e5f
 |-
-|
 | 442
 | ripd: resolve debug statements issue
 | 0fa0335316ce14a79ea4bbb0c40e1322c9941dd3
 | 49efb768502ddb1bb78d609c25b3818c6a519a2a
 |-
 |
-|
 | ripngd: copy debug statements fix from ripd
 | b016e9def4255a7406f5633c6edb820e13c9088e
 | 842d3c64415fc197de7b691a60d660bf82a8333f
 |-
 |
-|
 | bgpd: improve "monotonic" uptime correction
 | 30b0017696dfe300b6ea630a6b6c91ea440d7828
 | 0aa47426e4958b40ee6143d5d176b3090518e124
 |-
-|
 | 608
 | doc: fix "ipv6 address" interface command syntax
 | e6844aa5d23cf56dd1f31afc96e8145ab188953f
 | f668053f1453d64296db6807101450ad749ba730
 |-
 |
-|
 | lib: Fix accounting of memory
 | cca85d27a59c31e1b20e4c4adc7d9bb57606e584
 |
 |-
-|
 |
 | bgpd: fix bgp_node locking issues
 | 6c88b44dcb26b60bb1f93e5c387aa102019ed849
 |
 |-
 |
-|
 | bgpd: use XCALLOC to allocate bgpd damp array
 | fac9c6b63aa74b34a22c89f005f7241d65a1765a
 | 0ddff5764f736c0a6d0d07b28bf98970624f263b
 |-
-|
 |
 | bgpd: fix errors in aggregate address command
 | f6269b4f7a2faddc44d03ff0a0e4d141562c67ee
 |
 |-
 |
-|
 | bgpd: unlock node on aggregate error
 | 368473f6120ff295253bcc0d774c6bd75d8cf98b
 |
 |-
-|
 |
 | bgpd: fix use of free memory by update_rsclient
 | 7badc26301c8063dc2c6f171c11f9af4f3d0df20
 |
 |-
 |
-|
 | bgpd: Fix display of unsigned attributes
 | c099baf6f0a6509d70fb62a8d6341432abb50d91
 | f4ac0fee73100c6268365df31096a64443bfb93b
 |-
-|
 |
 | bgpd: Remove extra lock on interior table node
 | 25ff1e88bb5f1b0a16a364d7206db3ebdc5ecf52
 |
 |-
 |
-|
 | lib: Better hashing of string values using Bernstein hash
 | 6392aa83c4f895ebbd23817c68d9b0da0de2e0f8
 |
 |-
-|
 |
 | bgpd: use Jenkins hash for BGP transit, cluster and attr hashes
 | c8e7b8959051bf525183bdbff605e54b4b532e2c
 |
 |-
 |
-|
 | lib: Add a function to delete all interfaces
 | 4bd045d5dd28653af899c01d6f0c413d74677114
 | 5eefa733e83d079812a03a10acf5e4e03f245284
 |-
-|
 |
 | lib: zlog should clean up its memory
 | 7e69d993673597334b1e1b3d1072a4c064f293d5
 | cd3355b83202bc109045ba1e90b6725610aa256d
 |-
 |
-|
 | ospf6d: Fix memory allocation issues in SPF
 | 1d19234e79c77a7d55194b513f2a77c6a691bc2c
 | 6d73fd16a8e23bb44fe2a3f2d11997c2d2692999
 |-
-|
 |
 | ospf6d: Remove obsolete code
 | fd795eb89cc421097f6580016ea9fbd3585d07bb
 | 0e8257d21e814c46aca485d58bcfa73e06354cad
 |-
 |
-|
 | ospf6d: Have ospf6d cleanup when it terminates normally
 | ae2254aa7f2eb7436734f497658f1f26f4bf37c7
 | 0b5bccd3141323027a9bf375476233d30c1c1a2d
 |-
-|
 |
 | ospf6d: Route locking (memory) cleanup
 | e7a6d80d4fe70a546a33ffe063f182252237ccd8
 | 6dabbbdfbb677cfd75482cba738af4319a39abc0
 |-
 |
-|
 | ospf6d: Extend the "[no] debug ospf6 route" vty commands
 | 8f228de7b3f9d6f641c75b27ac7ac6e5862cf804
 | 8b34dbf5e909ce8cf8a637b865ee7e1d89c1b1d1
 |-
-|
 |
 | bgpd/security: CVE-2010-1674 Fix crash due to extended-community parser error
 | 0c46638122f10019a12ae9668aec91691cf2e017
 | fc09716b81e67f2d06dc92ff7bcb1efdf18c4eec
 |-
 |
-|
 | bgpd: Rollback some of the changes made for invalid AS_PATH segment fix
 | ab005298526f4b14126cae1a6461ad3d700af29c
 |
 |-
-|
 |
 | tests: Extend aspath_test.c with cases for invalid segments & attributes
 | 50ef565e4e689ba653b9709be4d28a01f6cca885
 |
 |-
 |
-|
 | bgpd: Try fix extcommunity resource allocation probs, particularly with 'set extcom..'
 | f6f434b2822c453f898552537180a812538bd19e
 |
 |-
-|
 |
 | tools/multiple-bgpd.sh: set some community attributes to help test them
 | c112af27ed8f158ecece0d73ce2016c166076c00
 |
 |-
 |
-|
 | '''(trouble, fixed later)''' bgpd: Remove AS Path limit/TTL functionality
 | c8f3fe3063cb9ff193b13011cfbda3e605395340
 | e70e575a8cb1edcab2eedade04bb4ac31938bddf
 |-
-|
 |
 | bgpd: Implement revised error handling for partial optional/trans. attributes
 | b881c7074bb698aeb1b099175b325734fc6e44d2
