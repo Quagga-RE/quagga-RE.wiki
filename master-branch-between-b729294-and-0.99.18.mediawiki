@@ -26,7 +26,7 @@
 |-
 |
 |
-| lib: Thread scheduler should be fair and not let events starve I/O and timers
+| '''(trouble, reverted)''' lib: Thread scheduler should be fair and not let events starve I/O and timers
 | 2613abe64fe48761d798942af8dc0ec90c804b22
 | 1345d84137663a2e10f5b79b363618ce547c8b6a
 |-
@@ -131,10 +131,10 @@
 | ospfd: potential fix for router-id change assert on refresh cleanup patch
 | dfbd5176ea863e378999c03314dc42adfdd4e424
 | def871d0c7a4b65a7f813cdcf7bbc04a29692ccd
-|- style="color:red;"
+|-
 |
 |
-| ospfd: Remove oi field from LSA, have network_lsa_refresh look up when needed
+| '''(trouble, fixed later)''' ospfd: Remove oi field from LSA, have network_lsa_refresh look up when needed
 | 4dd87df5af8a59174362e44f83df11f12457c8b4
 | a3395453803e8b71947ce915ae3a2a93f4fea2de
 |-
@@ -311,10 +311,10 @@
 | tools/multiple-bgpd.sh: set some community attributes to help test them
 | c112af27ed8f158ecece0d73ce2016c166076c00
 |
-|- style="color:red;"
+|-
 |
 |
-| bgpd: Remove AS Path limit/TTL functionality
+| '''(trouble, fixed later)''' bgpd: Remove AS Path limit/TTL functionality
 | c8f3fe3063cb9ff193b13011cfbda3e605395340
 | e70e575a8cb1edcab2eedade04bb4ac31938bddf
 |-
