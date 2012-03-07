@@ -72,6 +72,7 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[bgpd-Google-multipath | Google multipath BGP]]
 * Chris Hall patches
 * more commits from master branch
+* [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
 |}
 
 == using QRE ==
