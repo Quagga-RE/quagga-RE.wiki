@@ -65,6 +65,7 @@ Some of the other improvements, which have no associated bug ID, are:
 * more commits from master branch
 * [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]]
 * [[Babel-protocol-daemon | Babel protocol daemon]]
+* [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
 |-
 | RE-0.99.17.8
 | planned
