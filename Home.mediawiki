@@ -78,7 +78,7 @@ Some of the other improvements, which have no associated bug ID, are:
 QRE git repository is currently hosted on [https://github.com/Quagga-RE/quagga-RE GitHub]:
 * git://github.com/Quagga-RE/quagga-RE.git (native git, read-only)
 * git@github.com:Quagga-RE/quagga-RE.git (ssh+git, developer read-write access)
-One way of using this repository cloning it. Upon cloning, the <tt>RE-testing-0.99</tt> branch is selected by default. Use <tt>git branch -a</tt> to see the additional branches:
+Upon cloning, the <tt>RE-testing-0.99</tt> branch is selected by default. Use <tt>git branch -a</tt> to see the additional branches:
 <pre>
 $ git branch -a
 * RE-testing-0.99
@@ -87,60 +87,6 @@ $ git branch -a
   remotes/origin/RE-testing-0.99
   remotes/origin/master
 </pre>
-Another way is to setup remote branches, for example, in a repository cloned from the "mainstream" Quagga repository:
-<pre>
-$ git clone git://code.quagga.net/quagga.git
-Cloning into quagga...
-remote: Counting objects: 25001, done.
-remote: Compressing objects: 100% (7189/7189), done.
-remote: Total 25001 (delta 19892), reused 22563 (delta 17755)
-Receiving objects: 100% (25001/25001), 8.44 MiB | 317 KiB/s, done.
-Resolving deltas: 100% (19892/19892), done.
-$ cd quagga/
-$ git branch -a
-* master
-  remotes/origin/+paul/ospfd/201012-review
-  remotes/origin/HEAD -> origin/master
-  remotes/origin/bgpd/pgbgp
-  remotes/origin/debug.zrealloc
-  remotes/origin/feature.bgp-vty-view-af
-  remotes/origin/master
-  remotes/origin/paul/ospfd/201012-review
-  remotes/origin/quagga_0_98_stable
-  remotes/origin/queued/paul
-$ git remote add QRE git://github.com/Quagga-RE/quagga-RE.git
-$ git fetch QRE
-remote: Counting objects: 107, done.
-remote: Compressing objects: 100% (68/68), done.
-remote: Total 79 (delta 57), reused 16 (delta 11)
-Unpacking objects: 100% (79/79), done.
-From git://code.quagga.net/quagga-RE
- * [new branch]      RE-stable-0.99 -> QRE/RE-stable-0.99
- * [new branch]      RE-testing-0.99 -> QRE/RE-testing-0.99
- * [new branch]      master     -> QRE/master
- * [new tag]         RE-0.99.17.1 -> RE-0.99.17.1
-$ git branch -a
-* master
-  remotes/QRE/RE-stable-0.99
-  remotes/QRE/RE-testing-0.99
-  remotes/QRE/master
-  remotes/origin/+paul/ospfd/201012-review
-  remotes/origin/HEAD -> origin/master
-  remotes/origin/bgpd/pgbgp
-  remotes/origin/debug.zrealloc
-  remotes/origin/feature.bgp-vty-view-af
-  remotes/origin/master
-  remotes/origin/paul/ospfd/201012-review
-  remotes/origin/quagga_0_98_stable
-  remotes/origin/queued/paul
-$ git checkout RE-testing-0.99
-Branch RE-testing-0.99 set up to track remote branch RE-testing-0.99 from QRE.
-Switched to a new branch 'RE-testing-0.99'
-$ git branch
-* RE-testing-0.99
-  master
-</pre>
-Pushing commits to the server requires being on the "gitqre" group and agreeing to abide by the rules of QRE.
 
 ==Fundamental purpose of branches==
 ===RE-testing-0.99===
