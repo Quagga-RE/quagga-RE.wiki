@@ -76,20 +76,6 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
 |}
 
-== using QRE ==
-QRE git repository is currently hosted on [https://github.com/Quagga-RE/quagga-RE GitHub]:
-* git://github.com/Quagga-RE/quagga-RE.git (native git, read-only)
-* git@github.com:Quagga-RE/quagga-RE.git (ssh+git, developer read-write access)
-Upon cloning, the <tt>RE-testing-0.99</tt> branch is selected by default. Use <tt>git branch -a</tt> to see the additional branches:
-<pre>
-$ git branch -a
-* RE-testing-0.99
-  remotes/origin/HEAD -> origin/RE-testing-0.99
-  remotes/origin/RE-stable-0.99
-  remotes/origin/RE-testing-0.99
-  remotes/origin/master
-</pre>
-
 ==Fundamental purpose of branches==
 ===RE-testing-0.99===
 This is where all changes covered by RE process are initially applied. The code from this branch is deployed onto routers and the result is checked for regressions. In case a commit is found to cause trouble in a high-priority component of Quagga, the regression must be addressed by means of commit reversal or a bugfix. The respective committer is personally responsible for this mitigation performed in a timely manner, and it is assumed, that committers perform testing of their own commits rather than leave it for someone else. There is no "someone else", risks must be managed right here. <b>The purpose of this branch is to detect mess before it is copied elsewhere.</b>
