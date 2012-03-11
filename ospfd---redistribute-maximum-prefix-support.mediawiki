@@ -1,38 +1,10 @@
-Incomplete, but mostly finished. Final testing is being performed by Denis.
-{| border=1
-|+ mapping of commits
-! summary
-! RE-testing-0.99 commit
-! RE-stable-0.99 commit
-! master commit
-|-
-| ospfd: basic "redistribute maximum-prefix" support
-| 54bf99059e69f4e99d0d3eeda22f0c2e771fc5b6
-|
-|
-|-
-| ospfd: improve maximum-prefix implementation
-| 03a920cd941593da036fa3b03792e6a0ae4f7755
-|
-|
-|-
-| ospfd: justify maximum-prefix LSA counter
-| daa3917865d343d4275682eb2d0f0c240b5685ee
-|
-|
-|-
-| ospfd: redo lsa_redistribute_count processing
-| 5470d659fe13a2e889e1f812bca972fc48149a82
-|
-|
-|-
-| ospfd: use hard limit in maximum-prefix check
-| c598dfe1278a0e3d814030574f7aefe4d028da14
-|
-|
-|-
-| doc: "redistribute maximum-prefix" in ospfd
-| 30313b8ca2bd696d5dabc26a490d6bf5970febee
-|
-|
-|}
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               54bf990         ospfd: basic "redistribute maximum-prefix" support
+               03a920c         ospfd: improve maximum-prefix implementation
+               daa3917         ospfd: justify maximum-prefix LSA counter
+               5470d65         ospfd: redo lsa_redistribute_count processing
+               c598dfe         ospfd: use hard limit in maximum-prefix check
+               30313b8         doc: "redistribute maximum-prefix" in ospfd
+</pre>
