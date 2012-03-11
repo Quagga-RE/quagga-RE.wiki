@@ -1,10 +1,10 @@
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
-               54bf990         ospfd: basic "redistribute maximum-prefix" support
-               03a920c         ospfd: improve maximum-prefix implementation
-               daa3917         ospfd: justify maximum-prefix LSA counter
-               5470d65         ospfd: redo lsa_redistribute_count processing
-               c598dfe         ospfd: use hard limit in maximum-prefix check
-               30313b8         doc: "redistribute maximum-prefix" in ospfd
+71a7624        54bf990         ospfd: basic "redistribute maximum-prefix" support
+d529425        03a920c         ospfd: improve maximum-prefix implementation
+c0c884a        daa3917         ospfd: justify maximum-prefix LSA counter
+7bef791        5470d65         ospfd: redo lsa_redistribute_count processing
+0166f3b        c598dfe         ospfd: use hard limit in maximum-prefix check
+23f1d91        30313b8         doc: "redistribute maximum-prefix" in ospfd
 </pre>
