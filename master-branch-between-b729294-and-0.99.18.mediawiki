@@ -153,12 +153,12 @@
 |
 | lib: Fix accounting of memory
 | cca85d27a59c31e1b20e4c4adc7d9bb57606e584
-|
+| 07d5fe0aa3546fe319bea3cebcce74870f20cb0b
 |-
 |
 | bgpd: fix bgp_node locking issues
 | 6c88b44dcb26b60bb1f93e5c387aa102019ed849
-|
+| 2887470d135a19e006e108059105d6ccda10c371
 |-
 |
 | bgpd: use XCALLOC to allocate bgpd damp array
@@ -168,12 +168,12 @@
 |
 | bgpd: fix errors in aggregate address command
 | f6269b4f7a2faddc44d03ff0a0e4d141562c67ee
-|
+| 1d7de2d5255a529706a245d2825ec9126b24e14d
 |-
 |
 | bgpd: unlock node on aggregate error
 | 368473f6120ff295253bcc0d774c6bd75d8cf98b
-|
+| e52742a1ea0862460ba2b391d9d77481c8b245ef
 |-
 |
 | bgpd: fix use of free memory by update_rsclient
@@ -258,7 +258,7 @@
 |
 | tools/multiple-bgpd.sh: set some community attributes to help test them
 | c112af27ed8f158ecece0d73ce2016c166076c00
-|
+| d44bb6e48dfb165a35a2437ec036c0cfb480ae86
 |-
 |
 | '''(trouble, fixed later)''' bgpd: Remove AS Path limit/TTL functionality
