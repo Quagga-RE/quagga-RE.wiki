@@ -58,7 +58,7 @@ Some of the other improvements, which have no associated bug ID, are:
 * some compilation warnings addressed
 |-
 | RE-0.99.17.7
-| planned
+| 2012-03-12
 |
 * [[Multi-Protocol-extensions-for-BGP(MULTICAST)-[RFC-2858]---G-Balaji | MP-BGP patchset]]
 * [[ospfd---redistribute-maximum-prefix-support | ospfd: redistribute maximum-prefixes]]
