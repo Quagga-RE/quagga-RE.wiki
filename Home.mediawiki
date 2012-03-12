@@ -68,6 +68,11 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
 |-
 | RE-0.99.17.8
+| 2012-03-12
+|
+Hotfix for babeld building issue.
+|-
+| RE-0.99.17.9
 | planned
 |
 * [[bgpd-Google-multipath | Google multipath BGP]]
