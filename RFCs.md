@@ -25,6 +25,9 @@
 
 ## IS-IS
 * [**ISO/IEC 10589:2002**](http://standards.iso.org/ittf/PubliclyAvailableStandards/c030932_ISO_IEC_10589_2002%28E%29.zip)
+* [RFC1195: Use of OSI IS-IS for Routing in TCP/IP and Dual Environments](http://tools.ietf.org/html/rfc1195)
+* [RFC5302: Domain-Wide Prefix Distribution with Two-Level IS-IS](http://tools.ietf.org/html/rfc5302)
+* [RFC5304: IS-IS Cryptographic Authentication](http://tools.ietf.org/html/rfc5304)
 
 ## BGP-4
 * [RFC1265: BGP protocol alalysis](http://tools.ietf.org/html/rfc1265)
