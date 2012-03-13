@@ -1,6 +1,7 @@
+== round 1 (in RE-0.99.17.7) ==
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
-
+************** *************** *******
 a526e05        d30b3c8         babeld initial import, for Babel routing protocol.
 9cbdd2c        89fe5f0         babeld: clean kernel_zebra (old functions, fields...).
 c21c59b        77dfc02         babeld: address FreeBSD "struct route" issue
@@ -68,4 +69,12 @@ c88a00d        1df80a6         babeld: more helpful sample conf file.
 79c7380        a96cb3c         babeld: fix typo in kernel_route_add_v6.
 87763c9        170bc9f         babeld: consolidate zebra interface into fewer functions.
 3d54137        25892b3         babeld: 3 more timing statements in config text
-f5b938c        41ff722         babeld: remove "parasitic" mode.</pre>
+f5b938c        41ff722         babeld: remove "parasitic" mode.
+</pre>
+== round 2 (in RE-0.99.17.8) ==
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+b842119        0baf94b         babeld: Include babel_main.h in noinst_HEADERS.
+35636c7        627a599         babeld: merge kernel_zebra.c into kernel.c.
+</pre>
