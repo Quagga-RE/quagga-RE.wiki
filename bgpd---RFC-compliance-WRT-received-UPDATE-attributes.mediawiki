@@ -1,7 +1,7 @@
 A series of cases initiated by Jerry Scharf. Every commit present in RE-testing-0.99 so far seems to do its job. Some of the commits are merged, but some are not yet. Bugs marked "OK" have been confirmed by Jerry to be completely fixed.
 <pre>
 master  RE-stable-0.99 RE-testing-0.99 bugzilla   summary
-******* ************** *************** ********   *******
+******* ************** *************** ********** *******
 0ea968d d0511bd        6f3b7a9         674 (OK)   bgpd: check LOCAL_PREF attribute flags
 214bcaa e531d4a        77a20b8         676/1 (OK) bgpd: add missing "partial" flag checks
 N/A     9ebf400        5f28299         676/2 (OK) bgpd: fix AS4_PATH attr flag check
