@@ -1,4 +1,4 @@
-A series of cases initiated by Jerry Scharf. Every commit present in RE-testing-0.99 so far seems to do its job. Some of the commits are merged, but some are not yet. Bugs marked green have been confirmed by Jerry to be completely fixed.
+A series of cases initiated by Jerry Scharf. Every commit present in RE-testing-0.99 so far seems to do its job. Some of the commits are merged, but some are not yet. Bugs marked "OK" have been confirmed by Jerry to be completely fixed.
 <pre>
 master  RE-stable-0.99 RE-testing-0.99 bugzilla   summary
 ******* ************** *************** ********   *******
@@ -6,8 +6,8 @@ master  RE-stable-0.99 RE-testing-0.99 bugzilla   summary
 214bcaa e531d4a        77a20b8         676/1 (OK) bgpd: add missing "partial" flag checks
 N/A     9ebf400        5f28299         676/2      bgpd: fix AS4_PATH attr flag check
 2cfadf0 7d25f18        197fb41         677 (OK)   bgpd: check MULTI_EXIT_DISC attr flags
-9eba2ad ca22cc4        cfa5847         678/1      bgpd: check ATOMIC_AGGREGATE attr flags
-b4cd242 12da1a1        36490db         678/2      bgpd: check AGGREGATOR attr flags
+9eba2ad ca22cc4        cfa5847         678/1 (OK) bgpd: check ATOMIC_AGGREGATE attr flags
+b4cd242 12da1a1        36490db         678/2 (OK) bgpd: check AGGREGATOR attr flags
 a624cae 047d6a6        d8fcead         679        bgpd: improve attr length error handling
 bc3443e 3eca6f0        4561037         680 (OK)   bgpd: improve NEXT_HOP attribute checks
 2d42e68 19e7654        7aff507                    bgpd: ignore 4 bits of attribute flags byte
