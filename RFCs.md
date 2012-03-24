@@ -1,6 +1,6 @@
 ## RIP-2
 * [**RFC2453: RIP version 2**](http://tools.ietf.org/html/rfc2453)
-* [RFC2082: RIP-2 MD5 authentication](http://tools.ietf.org/html/rfc2082)
+* [RFC4822: RIPv2 Cryptographic Authentication](http://tools.ietf.org/html/rfc4822)
 * [RFC1722: RIP version 2 protocol applicability statement](http://tools.ietf.org/html/rfc1722)
 
 ## RIPng
