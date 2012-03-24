@@ -5,7 +5,7 @@
 
 ## RIPng
 * [**RFC2080: RIPng for IPv6**](http://tools.ietf.org/html/rfc2080)
-* [RFC2080: RIPng Protocol Applicability Statement](http://tools.ietf.org/html/rfc2081)
+* [RFC2081: RIPng Protocol Applicability Statement](http://tools.ietf.org/html/rfc2081)
 
 ## OSPF-2
 * [RFC1245: OSPF protocol analysis](http://tools.ietf.org/html/rfc1245)
