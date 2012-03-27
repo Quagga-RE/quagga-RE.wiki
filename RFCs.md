@@ -32,6 +32,7 @@
 * [RFC5304: IS-IS Cryptographic Authentication](http://tools.ietf.org/html/rfc5304)
 
 ## BGP-4
+* [detailed list of BGP path attributes](BGP-attributes)
 * [RFC1265: BGP protocol alalysis](http://tools.ietf.org/html/rfc1265)
 * [RFC1266: Experience with the BGP protocol](http://tools.ietf.org/html/rfc1266)
 * [**RFC4271: A border gateway protocol 4 (BGP-4)**](http://tools.ietf.org/html/rfc4271)
