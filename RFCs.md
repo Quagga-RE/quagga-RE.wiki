@@ -58,7 +58,6 @@
 * [RFC2365: Administratively scoped IP multicast](http://tools.ietf.org/html/rfc2365)
 * [RFC2432: Terminology for IP multicast benchmarking](http://tools.ietf.org/html/rfc2432)
 * [RFC2588: IP multicast and firewalls](http://tools.ietf.org/html/rfc2588)
-* [RFC2858: Multiprotocol Extensions for BGP-4](http://tools.ietf.org/html/rfc2858)
 * [RFC2991: Multipath issues in unicast and multicast next-hop selection](http://tools.ietf.org/html/rfc2991)
 * [RFC3170: IP multicast applications: challenges and solutions](http://tools.ietf.org/html/rfc3170)
 * [RFC3171: IANA guidelines for IPv4 multicast address assignments](http://tools.ietf.org/html/rfc3171)
