@@ -44,6 +44,7 @@
 * [RFC2270: using a dedicated AS for sites homed to a single provider](http://tools.ietf.org/html/rfc2270)
 * [RFC4456: BGP route reflection - an alternative to full mesh IBGP](http://tools.ietf.org/html/rfc4456)
 * [RFC3221: Commentary on inter-domain routing in the Internet](http://tools.ietf.org/html/rfc3221)
+* [RFC4724: Graceful Restart Mechanism for BGP](http://tools.ietf.org/html/rfc4724)
 
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
