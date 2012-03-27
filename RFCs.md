@@ -19,6 +19,7 @@
 * [RFC3137: OSPF stub router advertisement](http://tools.ietf.org/html/rfc3137)
 * [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
 * [RFC5709: OSPFv2 HMAC-SHA Cryptographic Authentication](http://tools.ietf.org/html/rfc5709)
+* [RFC3623: Graceful OSPF Restart](http://tools.ietf.org/html/rfc3623)
 
 ## OSPF-3
 * [**RFC5340: OSPF for IPv6**](http://tools.ietf.org/html/rfc5340)
