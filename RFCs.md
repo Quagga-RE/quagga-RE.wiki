@@ -45,6 +45,9 @@
 * [RFC4456: BGP route reflection - an alternative to full mesh IBGP](http://tools.ietf.org/html/rfc4456)
 * [RFC3221: Commentary on inter-domain routing in the Internet](http://tools.ietf.org/html/rfc3221)
 * [RFC4724: Graceful Restart Mechanism for BGP](http://tools.ietf.org/html/rfc4724)
+* [RFC4760: Multiprotocol Extensions for BGP-4](http://tools.ietf.org/html/rfc4760)
+* [RFC4360: BGP Extended Communities Attribute](http://tools.ietf.org/html/rfc4360)
+* [RFC4893: BGP Support for Four-octet AS Number Space](http://tools.ietf.org/html/rfc4893)
 
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
