@@ -1,0 +1,44 @@
+__NOTOC__
+(originally written by Paul Jakma for the old Quagga wiki)
+==Get a good release together, and queue it up in git==
+* edit '''<tt>configure.ac</tt>''', bump the release number
+* do a '''<tt>make dist</tt>''', ensure it produces a '''<tt>quagga-<newrelease>.tar.gz</tt>''' (if this is a fresh cloned repository, '''<tt>./update-autotools && ./configure</tt>''' will do necessary initialization)
+* build test this new tarball (even if you've already tested the Quagga sources to your satisfication, preferably on multiple OSes): '''<tt>./configure && make all</tt>'''
+* save local working copy:<pre>git add configure.ac && git commit</pre>
+
+==When happy, push out the release==
+...to the canonical quagga.git tree (below presumes your local git HEAD is the release)
+* tag it:<pre>git tag quagga_<version>_release</pre>
+* ideally you'll have set up your git config with appropriate shorthand aliases, but otherwise:<pre>git push ssh://code.quagga.net/var/git/quagga.git HEAD:master quagga_<version>_release</pre>This pushes your local HEAD to the 'master' branch at the given repository, and also pushes out the tag.
+
+==Generate changelogs==
+* the full changelog file:<pre>git log --no-merges quagga_0_99_11_release..quagga_0_99_12_release > quagga-0.99.12.changelog.txt</pre>
+* the subject lines, suitable for use as a summary in the release announcement to quagga-users and the website:<pre>git log --no-merges --pretty=short quagga_0_99_11_release..quagga_0_99_12_release | egrep -v '^(commit|short|Author|$)'</pre>
+
+==Sign release tarball==
+Create a detached, ASCII, PGP signature using the maintainers key:
+<pre>gpg -ab -u maintainers@quagga.net quagga-<ver>.tar.gz</pre>
+You should now have 3 files, e.g.:
+<pre>
+$ ls quagga-0.99.12*
+quagga-0.99.12.changelog.txt quagga-0.99.12.tar.gz quagga-0.99.12.tar.gz.asc
+</pre>
+
+==Upload the files==
+* to a staging directory on code.quagga.net, and then move them to the download directory to release them:
+<pre>
+localhost$ scp  quagga-0.99.12* code.quagga.net:/tmp
+quagga-0.99.12.changelog.txt                  100% 5542     5.4KB/s 00:00
+quagga-0.99.12.tar.gz                         100% 2112KB   2.1MB/s 00:00
+quagga-0.99.12.tar.gz.asc                     100%  262     0.3KB/s 00:00
+
+paul@code:~$ cd /var/www/vhosts/www.quagga.net/
+paul@code:/var/www/www.quagga.net$ mv /tmp/quagga-0.99.12.* download/
+</pre>
+* to [https://sourceforge.net/projects/quagga/files/ SourceForge FRS]
+
+==Announce==
+* use the subject-summary log from step 3 to create a release announcement
+* update the [http://quagga.net website] with this
+* update [http://freshmeat.net/projects/quagga/releases/new Freshmeat project page]
+* email the list.
