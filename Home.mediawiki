@@ -26,7 +26,7 @@ QRE is expected to produce 2-3 versions during year 2011, which will be named 0.
 |-
 | RE-0.99.17.4
 | 2011-09-26
-| * Address [[CROSS-CVEs-2011-3323-through-2011-3327 | VU#668534]]
+| * Address [[CROSS-CVEs-2011-3323-through-2011-3327 | CROSS CVEs 2011 3323 through 2011 3327]] ([http://www.kb.cert.org/vuls/id/668534 VU#668534]) 
 |-
 | RE-0.99.17.5
 | 2011-09-29
@@ -66,6 +66,7 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]]
 * [[Babel-protocol-daemon | Babel protocol daemon]]
 * [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
+* [http://www.kb.cert.org/vuls/id/551715 VU#551715]
 |-
 | RE-0.99.17.8
 | 2012-03-12
