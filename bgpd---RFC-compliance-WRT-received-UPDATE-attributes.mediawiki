@@ -1,4 +1,4 @@
-A series of cases initiated by Jerry Scharf. Every commit present in RE-testing-0.99 so far seems to do its job. Some of the commits are merged, but some are not yet. Bugs marked "OK" have been confirmed by Jerry to be completely fixed.
+A series of cases initiated by OSR. Bugs marked with "OK" have been confirmed by OSR to be completely fixed.
 <pre>
 master  RE-stable-0.99 RE-testing-0.99 bugzilla   summary
 ******* ************** *************** ********** *******
@@ -19,4 +19,7 @@ d595b56 5de1719        e2afcb5                    bgpd: check ORIGINATOR_ID attr
 565b828 efb2c33        c8d74cb                    bgpd: add flag checks for MP_(UN)REACH_NLRI
 afcb767 26f5e78        575d6fc                    bgpd: rewrite attr flag error logging
 2675518 0f572cd        ffe3293                    bgpd: fix 2 more cases of length error reporting
+                       25201b3                    bgpd: update checks for AS4_AGGREGATOR attribute
+                       8e91316                    bgpd: update checks for COMMUNITIES attribute
+                       210cf61                    bgpd: update checks for EXT_COMMUNITIES attribute
 </pre>
