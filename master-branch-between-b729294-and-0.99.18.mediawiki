@@ -178,7 +178,7 @@
 |
 | bgpd: fix use of free memory by update_rsclient
 | 7badc26301c8063dc2c6f171c11f9af4f3d0df20
-|
+| 89f67cff95bf548b466c341960c75f4088360531
 |-
 |
 | bgpd: Fix display of unsigned attributes
@@ -188,12 +188,12 @@
 |
 | bgpd: Remove extra lock on interior table node
 | 25ff1e88bb5f1b0a16a364d7206db3ebdc5ecf52
-|
+| 11ff7a478a304bac08fa182d611736ad71553ec4
 |-
 |
 | lib: Better hashing of string values using Bernstein hash
 | 6392aa83c4f895ebbd23817c68d9b0da0de2e0f8
-|
+| 24b2f225c8c55978f1bfc3273916ef9c05c99a6c
 |-
 |
 | bgpd: use Jenkins hash for BGP transit, cluster and attr hashes
