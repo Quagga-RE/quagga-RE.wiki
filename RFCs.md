@@ -24,6 +24,7 @@
 ## OSPF-3
 * [**RFC5340: OSPF for IPv6**](http://tools.ietf.org/html/rfc5340)
 * [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
+* [RFC5187: OSPFv3 Graceful Restart](http://tools.ietf.org/html/rfc5187)
 
 ## IS-IS
 * [**ISO/IEC 10589:2002**](http://standards.iso.org/ittf/PubliclyAvailableStandards/c030932_ISO_IEC_10589_2002%28E%29.zip)
