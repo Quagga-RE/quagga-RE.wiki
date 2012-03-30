@@ -78,3 +78,9 @@ RE-stable-0.99 RE-testing-0.99 summary
 b842119        0baf94b         babeld: Include babel_main.h in noinst_HEADERS.
 35636c7        627a599         babeld: merge kernel_zebra.c into kernel.c.
 </pre>
+== round 3 ==
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               ccb6ae5         babeld: use setsockopt_ipv6_tclass()
+</pre>
