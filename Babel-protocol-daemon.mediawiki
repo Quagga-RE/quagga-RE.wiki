@@ -83,4 +83,5 @@ b842119        0baf94b         babeld: Include babel_main.h in noinst_HEADERS.
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
                ccb6ae5         babeld: use setsockopt_ipv6_tclass()
+               b63fd7b         babeld: change spelling of "show babel neighbour"
 </pre>
