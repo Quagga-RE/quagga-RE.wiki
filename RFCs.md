@@ -37,6 +37,7 @@
 * [RFC1265: BGP protocol alalysis](http://tools.ietf.org/html/rfc1265)
 * [RFC1266: Experience with the BGP protocol](http://tools.ietf.org/html/rfc1266)
 * [**RFC4271: A border gateway protocol 4 (BGP-4)**](http://tools.ietf.org/html/rfc4271)
+* [RFC5492: Capabilities Advertisement with BGP-4](http://tools.ietf.org/html/rfc5492)
 * [RFC1772: Application of the border gateway protocol in the Internet](http://tools.ietf.org/html/rfc1772)
 * [RFC1773: Experience with the BGP-4 protocol](http://tools.ietf.org/html/rfc1773)
 * [RFC1774: BGP-4 protocol analysis](http://tools.ietf.org/html/rfc1774)
