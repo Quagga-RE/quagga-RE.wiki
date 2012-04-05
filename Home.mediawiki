@@ -64,22 +64,27 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[ospfd---redistribute-maximum-prefix-support | ospfd: redistribute maximum-prefixes]]
 * more commits from master branch
 * [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]]
-* [[Babel-protocol-daemon | Babel protocol daemon]]
+* [[Babel-protocol-daemon | Babel protocol daemon]] (round 1)
 * [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
 * [http://www.kb.cert.org/vuls/id/551715 VU#551715]
 |-
 | RE-0.99.17.8
 | 2012-03-12
 |
-Hotfix for babeld building issue.
+* [[Babel-protocol-daemon | Babel protocol daemon]] (round 2, hotfix)
 |-
 | RE-0.99.17.9
+| planned
+|
+* more commits from master branch
+* [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
+|-
+| RE-0.99.17.10
 | planned
 |
 * [[bgpd-Google-multipath | Google multipath BGP]]
 * Chris Hall patches
 * more commits from master branch
-* [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
 |}
 
 ==Fundamental purpose of branches==
