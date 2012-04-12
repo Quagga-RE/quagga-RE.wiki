@@ -1,4 +1,3 @@
-__NOTOC__
 (originally written by Paul Jakma for the old Quagga wiki)
 ==Get a good release together, and queue it up in git==
 * edit '''<tt>configure.ac</tt>''', bump the release number
@@ -25,20 +24,4 @@ quagga-0.99.12.changelog.txt quagga-0.99.12.tar.gz quagga-0.99.12.tar.gz.asc
 </pre>
 
 ==Upload the files==
-* to a staging directory on code.quagga.net, and then move them to the download directory to release them:
-<pre>
-localhost$ scp  quagga-0.99.12* code.quagga.net:/tmp
-quagga-0.99.12.changelog.txt                  100% 5542     5.4KB/s 00:00
-quagga-0.99.12.tar.gz                         100% 2112KB   2.1MB/s 00:00
-quagga-0.99.12.tar.gz.asc                     100%  262     0.3KB/s 00:00
-
-paul@code:~$ cd /var/www/vhosts/www.quagga.net/
-paul@code:/var/www/www.quagga.net$ mv /tmp/quagga-0.99.12.* download/
-</pre>
-* to [https://sourceforge.net/projects/quagga/files/ SourceForge FRS]
-
-==Announce==
-* use the subject-summary log from step 3 to create a release announcement
-* update the [http://quagga.net website] with this
-* update [http://freshmeat.net/projects/quagga/releases/new Freshmeat project page]
-* email the list.
+* to [https://github.com/Quagga-RE/quagga-RE/downloads GitHub download area]
