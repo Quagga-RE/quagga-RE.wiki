@@ -4,41 +4,41 @@
 ! optional/transitive
 ! normative reference
 |-
-| 1 || ORIGIN || T || RFC4271
+| 1 || ORIGIN || T || [http://tools.ietf.org/html/rfc4271 RFC4271]
 |-
-| 2 || AS_PATH || T || RFC4271
+| 2 || AS_PATH || T || [http://tools.ietf.org/html/rfc4271 RFC4271]
 |-
-| 3 || NEXT_HOP || T || RFC4271
+| 3 || NEXT_HOP || T || [http://tools.ietf.org/html/rfc4271 RFC4271]
 |-
-| 4 || MULTI_EXIT_DISC || O || RFC4271
+| 4 || MULTI_EXIT_DISC || O || [http://tools.ietf.org/html/rfc4271 RFC4271]
 |-
-| 5 || LOCAL_PREF || T || RFC4271
+| 5 || LOCAL_PREF || T || [http://tools.ietf.org/html/rfc4271 RFC4271]
 |-
-| 6 || ATOMIC_AGGREGATE || T || RFC4271
+| 6 || ATOMIC_AGGREGATE || T || [http://tools.ietf.org/html/rfc4271 RFC4271]
 |-
-| 7 || AGGREGATOR || O,T || RFC4271
+| 7 || AGGREGATOR || O,T || [http://tools.ietf.org/html/rfc4271 RFC4271]
 |-
-| 8 || COMMUNITIES || O,T || RFC1997
+| 8 || COMMUNITIES || O,T || [http://tools.ietf.org/html/rfc1997 RFC1997]
 |-
-| 9 || ORIGINATOR_ID || O || RFC4456
+| 9 || ORIGINATOR_ID || O || [http://tools.ietf.org/html/rfc4456 RFC4456]
 |-
-| 10 || CLUSTER_LIST || O || RFC4456
+| 10 || CLUSTER_LIST || O || [http://tools.ietf.org/html/rfc4456 RFC4456]
 |-
-| 11 || DPA (not supported in Quagga) || O,T || draft-ietf-idr-bgp-dpa-05 (expired)
+| 11 || DPA (not supported in Quagga) || O,T || [http://tools.ietf.org/html/draft-ietf-idr-bgp-dpa-05 draft-ietf-idr-bgp-dpa-05] (expired)
 |-
-| 12 || ADVERTISER (not supported in Quagga) || O || RFC1863
+| 12 || ADVERTISER (not supported in Quagga) || O || [http://tools.ietf.org/html/rfc1863 RFC1863]
 |-
-| 13 || RCID_PATH (not supported in Quagga) || O || RFC1863
+| 13 || RCID_PATH (not supported in Quagga) || O || [http://tools.ietf.org/html/rfc1863 RFC1863]
 |-
-| 14 || MP_REACH_NLRI || O || RFC4760
+| 14 || MP_REACH_NLRI || O || [http://tools.ietf.org/html/rfc4760 RFC4760]
 |-
-| 15 || MP_UNREACH_NLRI || O || RFC4760
+| 15 || MP_UNREACH_NLRI || O || [http://tools.ietf.org/html/rfc4760 RFC4760]
 |-
-| 16 || EXT_COMMUNITIES || O,T || RFC4360
+| 16 || EXT_COMMUNITIES || O,T || [http://tools.ietf.org/html/rfc4360 RFC4360]
 |-
-| 17 || AS4_PATH || O,T || RFC4893
+| 17 || AS4_PATH || O,T || [http://tools.ietf.org/html/rfc4893 RFC4893]
 |-
-| 18 || AS4_AGGREGATOR || O,T || RFC4893
+| 18 || AS4_AGGREGATOR || O,T || [http://tools.ietf.org/html/rfc4893 RFC4893]
 |-
-| 21 || AS_PATHLIMIT (not supported in Quagga) || O,T || draft-ietf-idr-as-pathlimit-03 (expired)
+| 21 || AS_PATHLIMIT (not supported in Quagga) || O,T || [http://tools.ietf.org/html/draft-ietf-idr-as-pathlimit-03 draft-ietf-idr-as-pathlimit-03] (expired)
 |}
