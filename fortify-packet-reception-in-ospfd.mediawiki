@@ -1,6 +1,7 @@
-* CVE-2012-0249
-* CVE-2012-0250
-* BZ#705
+* [http://www.kb.cert.org/vuls/id/551715 VU#551715]
+** [http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2012-0249 CVE-2012-0249]
+** [http://web.nvd.nist.gov/view/vuln/detail?vulnId=CVE-2012-0250 CVE-2012-0250]
+* [https://bugzilla.quagga.net/show_bug.cgi?id=705 BZ#705]
 == round 1 (in 0.99.17.7) ==
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
