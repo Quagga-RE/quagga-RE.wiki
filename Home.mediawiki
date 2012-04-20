@@ -78,6 +78,7 @@ Some of the other improvements, which have no associated bug ID, are:
 * more commits from master branch
 * [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
 * fixes for assertions on malformed prefixes
+* [[Babel-protocol-daemon | Babel protocol daemon]] (round 3)
 |-
 | RE-0.99.17.10
 | planned
