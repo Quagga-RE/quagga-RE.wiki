@@ -1,7 +1,7 @@
 * CVE-2012-0249
 * CVE-2012-0250
 * BZ#705
-== phase1 ==
+== round 1 (in 0.99.17.7) ==
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -16,9 +16,9 @@ ad101ea        8c0ac03         ospfd: fix packet length check for auth/LLS cases
 72b24a8        8824a0b         ospfd: bring ospf_check_auth() into focus
 f262d1f        f66557b         ospfd: reduce ospf_verify_header()
 </pre>
-== phase 2==
+== round 2 (in 0.99.17.9) ==
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
-               2d3e4e3         ospfd: adjust OSPF_ROUTER_LSA_MIN_SIZE for VL case
+1b4bf5f        2d3e4e3         ospfd: adjust OSPF_ROUTER_LSA_MIN_SIZE for VL case
 </pre>
