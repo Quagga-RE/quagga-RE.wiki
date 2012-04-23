@@ -24,4 +24,5 @@ afcb767 26f5e78        575d6fc                    bgpd: rewrite attr flag error 
                        210cf61                    bgpd: update checks for EXT_COMMUNITIES attribute
                        9bca889                    bgpd: generate own NOTIFICATIONs in MP_(UN)REACH_NLRI handlers
                        d70f649                    bgpd: no 2nd NOTIFICATION for a path attr error
+                       72234ca                    bgpd: fix recent OT commits for Partial flag case
 </pre>
