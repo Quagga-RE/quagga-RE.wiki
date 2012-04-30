@@ -1,0 +1,10 @@
+=== ripd ===
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               c0923a2         configure: list non-default libraries separately
+               24af978         ripd: cleanup ripd.h declarations
+               291a2a5         ripd: include 7 headers from ripd.h, not ripd.c
+               bf04003         ripd: auth sizes are constant, need no arg
+               49ea37c         ripd: dismiss rip_auth_prepare_str_send()
+</pre>
