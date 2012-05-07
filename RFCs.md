@@ -57,6 +57,7 @@
 * [RFC3107: Carrying Label Information in BGP-4](http://tools.ietf.org/html/rfc3107)
 * [RFC5549: Advertising IPv4 Network Layer Reachability Information with an IPv6 Next Hop](http://tools.ietf.org/html/rfc5549)
 * [IANA: Border Gateway Protocol (BGP) Parameters](http://www.iana.org/assignments/bgp-parameters/bgp-parameters.xml)
+* [IANA: BGP capability codes](http://www.iana.org/assignments/capability-codes/capability-codes.xml)
 
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
