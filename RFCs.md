@@ -53,6 +53,9 @@
 * [RFC4360: BGP Extended Communities Attribute](http://tools.ietf.org/html/rfc4360)
 * [RFC4893: BGP Support for Four-octet AS Number Space](http://tools.ietf.org/html/rfc4893)
 * [RFC5291: Outbound Route Filtering Capability for BGP-4](http://tools.ietf.org/html/rfc5291)
+* [RFC2918: Route Refresh Capability for BGP-4](http://tools.ietf.org/html/rfc2918)
+* [RFC3107: Carrying Label Information in BGP-4](http://tools.ietf.org/html/rfc3107)
+* [RFC5549: Advertising IPv4 Network Layer Reachability Information with an IPv6 Next Hop](http://tools.ietf.org/html/rfc5549)
 * [IANA: Border Gateway Protocol (BGP) Parameters](http://www.iana.org/assignments/bgp-parameters/bgp-parameters.xml)
 
 ## Babel
