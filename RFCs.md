@@ -32,6 +32,7 @@
 * [RFC1195: Use of OSI IS-IS for Routing in TCP/IP and Dual Environments](http://tools.ietf.org/html/rfc1195)
 * [RFC5302: Domain-Wide Prefix Distribution with Two-Level IS-IS](http://tools.ietf.org/html/rfc5302)
 * [RFC5304: IS-IS Cryptographic Authentication](http://tools.ietf.org/html/rfc5304)
+* [RFC5310: IS-IS Generic Cryptographic Authentication](http://tools.ietf.org/html/rfc5310)
 
 ## BGP-4
 * [detailed list of BGP path attributes](BGP-attributes)
