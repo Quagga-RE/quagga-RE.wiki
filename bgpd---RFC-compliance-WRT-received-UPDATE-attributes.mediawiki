@@ -19,10 +19,10 @@ d595b56 5de1719        e2afcb5                    bgpd: check ORIGINATOR_ID attr
 565b828 efb2c33        c8d74cb                    bgpd: add flag checks for MP_(UN)REACH_NLRI
 afcb767 26f5e78        575d6fc                    bgpd: rewrite attr flag error logging
 2675518 0f572cd        ffe3293                    bgpd: fix 2 more cases of length error reporting
-                       25201b3                    bgpd: update checks for AS4_AGGREGATOR attribute
-                       8e91316                    bgpd: update checks for COMMUNITIES attribute
-                       210cf61                    bgpd: update checks for EXT_COMMUNITIES attribute
-                       9bca889                    bgpd: generate own NOTIFICATIONs in MP_(UN)REACH_NLRI handlers
-                       d70f649                    bgpd: no 2nd NOTIFICATION for a path attr error
-                       72234ca                    bgpd: fix recent OT commits for Partial flag case
+        0edc6bf        25201b3                    bgpd: update checks for AS4_AGGREGATOR attribute
+        4630d30        8e91316                    bgpd: update checks for COMMUNITIES attribute
+        224ab6c        210cf61                    bgpd: update checks for EXT_COMMUNITIES attribute
+        98e05fb        9bca889                    bgpd: generate own NOTIFICATIONs in MP_(UN)REACH_NLRI handlers
+        c874d58        d70f649                    bgpd: no 2nd NOTIFICATION for a path attr error
+        701912a        72234ca                    bgpd: fix recent OT commits for Partial flag case
 </pre>
