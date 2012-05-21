@@ -33,7 +33,7 @@
 |
 | build: change sense of opaque-{lsa,te} enable args to enable by default
 | 36de261b57eab7a7539fb6527a1f02f3898cbafd
-|
+| d9f15b7f134a4c77dc0fa1711908709c0a5e2bcd
 |-
 |
 | ospfd: Compile fix for opaque support
@@ -58,7 +58,7 @@
 |
 | bgpd: RFC 5082 Generalized TTL Security Mechanism support
 | fa411a212b55bba650d68fd0456686f3e47b7395
-|
+| 3b6bdb22030c8772e27fcf174c977fb3d9bfbd45
 |-
 |
 | bgpd: Cleanups & fixes for minttl / GTSM
