@@ -58,12 +58,12 @@
 |
 | bgpd: RFC 5082 Generalized TTL Security Mechanism support
 | fa411a212b55bba650d68fd0456686f3e47b7395
-| 2de4f9f7aabafec4f56d30f956469deffd746b0d
+| c30964a9128ff23ef6224c2292746bfb3282104f
 |-
 |
 | bgpd: Cleanups & fixes for minttl / GTSM
 | 89b6d1f8e2759cc38bc768067abe3a296d93f454
-| 269619e105b627a0db0772e533d4e4924cab2009
+| 5b8bcf05b7e3b9d71427b31fedcff2ae91ce266b
 |-
 |
 | lib: Add support for IPv6 ttl security
@@ -78,7 +78,7 @@
 |
 | bgpd: refine the setting up of GTSM
 | f5a4827db60545309d0ee378b85acac56cf7837a
-| 77a3365dc4c8a91cc9ccd3597072012973cd67bc
+| 4e578f5a0ee40acb2bbc79ca630df09a886d542e
 |-
 |
 | bgpd: Fix merge error in jhash commit
@@ -123,7 +123,7 @@
 |
 | Omit --opaque-lsa from build (now default).
 | fe0a1a45c31f4ce8c15041cd213de4b6ac9f76a1
-|
+| 256168de672f7ef1955ea2853bf59ec91c579b12
 |-
 |
 | fix typo
