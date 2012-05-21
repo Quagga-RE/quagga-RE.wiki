@@ -58,27 +58,27 @@
 |
 | bgpd: RFC 5082 Generalized TTL Security Mechanism support
 | fa411a212b55bba650d68fd0456686f3e47b7395
-| dc5577348c94f2737bca3fd20409dbd775f0dc04
+| 2de4f9f7aabafec4f56d30f956469deffd746b0d
 |-
 |
 | bgpd: Cleanups & fixes for minttl / GTSM
 | 89b6d1f8e2759cc38bc768067abe3a296d93f454
-|
+| 269619e105b627a0db0772e533d4e4924cab2009
 |-
 |
 | lib: Add support for IPv6 ttl security
 | d876bdf4a84f40ac3f9bec8d5040858b3725db3e
-|
+| not required
 |-
 |
 | build: treat opaque-lsa default correctly for ospfapi
 | 0d51c7ef830c3930bb0d7207d93f26bcb8cee455
-|
+| e255e6db5cae5e45c535885c8f5f03d7f509e395
 |-
 |
 | bgpd: refine the setting up of GTSM
 | f5a4827db60545309d0ee378b85acac56cf7837a
-|
+| 77a3365dc4c8a91cc9ccd3597072012973cd67bc
 |-
 |
 | bgpd: Fix merge error in jhash commit
@@ -103,7 +103,7 @@
 |
 | ospf: Fix OSPF API and ospf-te LSA refreshers to match recent API change
 | 072990e22e66ed9a15261b70658dc4a8801975b5
-|
+| 79f2867fe21bb1ac2c1a16ff9c3edce8a54d01fe
 |-
 |
 | bgpd: trivial format / warning fixes
