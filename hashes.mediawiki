@@ -63,4 +63,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                551a30a         ripd: update bad packets/routes SNMP counters
                725a665         ripd: fix authentication of Tx Request messages
                63af127         ripd: fix processing of Rx Request messages
+               1148fca         ripd: fix handling of long HMAC-SHA keys
 </pre>
