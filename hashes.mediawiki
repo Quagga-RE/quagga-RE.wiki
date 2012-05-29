@@ -64,4 +64,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                725a665         ripd: fix authentication of Tx Request messages
                63af127         ripd: fix processing of Rx Request messages
                1148fca         ripd: fix handling of long HMAC-SHA keys
+               8798d81         ripd: call zlog_debug() outside of hash functions
 </pre>
