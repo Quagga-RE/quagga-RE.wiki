@@ -1,4 +1,5 @@
 https://github.com/balajig/quagga-devel
+== round 1 (in RE-0.99.17.7) ==
 {| border=1
 |+ mapping of commits
 ! summary
@@ -56,3 +57,10 @@ https://github.com/balajig/quagga-devel
 | b4e45f6
 |-
 |}
+
+== round 2 ==
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               2b846e4         zebra: feed MRIB with connected routes
+</pre>
