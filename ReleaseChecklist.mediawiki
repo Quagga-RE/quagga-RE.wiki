@@ -3,7 +3,7 @@
 * edit '''<tt>configure.ac</tt>''', bump the release number
 * do a '''<tt>make dist</tt>''', ensure it produces a '''<tt>quagga-<newrelease>.tar.gz</tt>''' (if this is a fresh cloned repository, '''<tt>./update-autotools && ./configure</tt>''' will do necessary initialization)
 * build test this new tarball (even if you've already tested the Quagga sources to your satisfication, preferably on multiple OSes): '''<tt>./configure && make all</tt>'''
-* save local working copy:<pre>git add configure.ac && git commit</pre>
+* save local working copy: '''<tt>git add configure.ac && git commit</tt>'''
 
 ==When happy, push out the release==
 ...to the canonical quagga.git tree (below presumes your local git HEAD is the release)
