@@ -81,6 +81,11 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[Babel-protocol-daemon | Babel protocol daemon]] (round 3)
 |-
 | RE-0.99.17.10
+| 2012-06-04
+|
+* [http://www.kb.cert.org/vuls/id/962587 VU#962587]
+|-
+| RE-0.99.17.11
 | planned
 |
 * [[bgpd-Google-multipath | Google multipath BGP]]
