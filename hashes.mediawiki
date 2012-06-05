@@ -65,4 +65,19 @@ RE-stable-0.99 RE-testing-0.99 summary
                63af127         ripd: fix processing of Rx Request messages
                1148fca         ripd: fix handling of long HMAC-SHA keys
                8798d81         ripd: call zlog_debug() outside of hash functions
+               fb46031         lib: fix segfault related to keychain functions
+               c46247c         lib: fix Rx key lookup procedure
+               94ff243         lib: unify keychain memory management
+               eb80fd1         lib: add multi-key lookup functions
+</pre>
+=== round4: ripd-independent crypto hash module ===
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               a68e77f         generalize crypto hash code as a part of libzebra
+               8ab606f         lib: add hash_algo_byname()
+               9dfde85         lib: add hash_algo_cli_str[]
+               2a0c99b         lib: add hash_library_init()
+               b3d449b         lib: add hash_algo_enabled()
+               edd5179         lib: list RIPEMD-160 and Whirlpool hash algorithms
 </pre>
