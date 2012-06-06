@@ -80,4 +80,7 @@ RE-stable-0.99 RE-testing-0.99 summary
                2a0c99b         lib: add hash_library_init()
                b3d449b         lib: add hash_algo_enabled()
                edd5179         lib: list RIPEMD-160 and Whirlpool hash algorithms
+               38ffb65         lib: update hash_make_hmac() comment block
+               8859282         lib: make auth_str const in hash_make_keyed_md5()
+               54ff8b6         ospfd: use crypto hash interface for Keyed-MD5
 </pre>
