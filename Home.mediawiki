@@ -88,6 +88,7 @@ Some of the other improvements, which have no associated bug ID, are:
 | RE-0.99.17.11
 | planned
 |
+* [[Babel-protocol-daemon | Babel protocol daemon]] (round 4)
 * [[bgpd-Google-multipath | Google multipath BGP]]
 * Chris Hall patches
 * more commits from master branch
