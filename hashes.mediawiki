@@ -83,4 +83,12 @@ RE-stable-0.99 RE-testing-0.99 summary
                38ffb65         lib: update hash_make_hmac() comment block
                8859282         lib: make auth_str const in hash_make_keyed_md5()
                54ff8b6         ospfd: use crypto hash interface for Keyed-MD5
+               c8b7061         lib: base hash_algo_byname() on hash_algo_cli_str[]
+</pre>
+=== round5: Babel authentication ===
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               f2fdcb0         babeld: focus Rx packet structure/sizing checks
+               797213b         babeld: improve Rx check for fixed-size TLVs
 </pre>
