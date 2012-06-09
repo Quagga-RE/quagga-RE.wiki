@@ -26,7 +26,7 @@ RE-stable-0.99 RE-testing-0.99 summary
                0e11094         ripd: RIP_DEBUG_DETAIL did not mean anything
                e992d59         doc: update "ip rip authentication mode" block
 </pre>
-=== round2: ripd refactoring ===
+=== round 2: ripd refactoring ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -50,7 +50,7 @@ RE-stable-0.99 RE-testing-0.99 summary
                a0ff995         ripd: treat Keyed-MD5 as a particular case of hash
                68b83c8         ripd: add Rx crypto sequence number handling
 </pre>
-=== round3: ripd HMAC-SHA (RFC4822) implementation and post-implementation fixes ===
+=== round 3: ripd HMAC-SHA (RFC4822) implementation and post-implementation fixes ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -70,7 +70,7 @@ RE-stable-0.99 RE-testing-0.99 summary
                94ff243         lib: unify keychain memory management
                eb80fd1         lib: add multi-key lookup functions
 </pre>
-=== round4: ripd-independent crypto hash module ===
+=== round 4: ripd-independent crypto hash module ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -85,7 +85,7 @@ RE-stable-0.99 RE-testing-0.99 summary
                54ff8b6         ospfd: use crypto hash interface for Keyed-MD5
                c8b7061         lib: base hash_algo_byname() on hash_algo_cli_str[]
 </pre>
-=== round5: Babel authentication ===
+=== round 5: Babel authentication ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
