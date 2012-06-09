@@ -85,3 +85,14 @@ RE-stable-0.99 RE-testing-0.99 summary
 a3c629e        ccb6ae5         babeld: use setsockopt_ipv6_tclass()
 67f0192        b63fd7b         babeld: change spelling of "show babel neighbour"
 </pre>
+== round 4 ==
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               8fcdb4e         babeld: fix receiving of IPv4 routes from zebra
+               7d0a2ae         babeld: fix processing of "address delete" event
+               da50318         babeld: update message.c declarations
+               204fd42         babeld: fix some "show babel ..." command tree issues
+               4b218cb         fix ZAPI/zserv blackhole/reject route processing
+               696e01e         babeld: fix management of unreachable routes
+</pre>
