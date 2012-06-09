@@ -89,6 +89,7 @@ RE-stable-0.99 RE-testing-0.99 summary
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
+               5546f84 babeld: add missing #ifndef wrapper macros for *.h
                f2fdcb0         babeld: focus Rx packet structure/sizing checks
                797213b         babeld: improve Rx check for fixed-size TLVs
 </pre>
