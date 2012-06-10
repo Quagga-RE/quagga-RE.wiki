@@ -95,4 +95,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                204fd42         babeld: fix some "show babel ..." command tree issues
                4b218cb         fix ZAPI/zserv blackhole/reject route processing
                696e01e         babeld: fix management of unreachable routes
+               671e45d         babeld: add a neighbor debug message
 </pre>
