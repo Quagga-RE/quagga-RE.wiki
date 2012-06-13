@@ -96,4 +96,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                4b218cb         fix ZAPI/zserv blackhole/reject route processing
                696e01e         babeld: fix management of unreachable routes
                671e45d         babeld: add a neighbor debug message
+               6b1232a         configure: exclude babeld from IPv4-only build
 </pre>
