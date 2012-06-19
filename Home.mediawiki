@@ -62,7 +62,7 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[Multi-Protocol-extensions-for-BGP(MULTICAST)-[RFC-2858]---G-Balaji | MP-BGP patchset]]
 * [[ospfd---redistribute-maximum-prefix-support | ospfd: redistribute maximum-prefixes]]
 * more commits from master branch
-* [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]]
+* [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]] (round 1)
 * [[Babel-protocol-daemon | Babel protocol daemon]] (round 1)
 * [[fortify-packet-reception-in-ospfd | fortify packet reception in ospfd]]
 * [http://www.kb.cert.org/vuls/id/551715 VU#551715]
@@ -79,6 +79,7 @@ Some of the other improvements, which have no associated bug ID, are:
 * [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
 * fixes for assertions on malformed prefixes
 * [[Babel-protocol-daemon | Babel protocol daemon]] (round 3)
+* [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]] (round 2)
 |-
 | RE-0.99.17.10
 | 2012-06-04
