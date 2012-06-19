@@ -100,4 +100,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                a0476fb         zebra: convert nexthop_types_desc[] for LOOKUP()
                b9c1e9a         implement IPv4 onlink nexthops
                7f450da         babeld: manage IPv4 routes using onlink nexthops
+               ed6878e         babeld: minor tweaks to "show babel" commands.
 </pre>
