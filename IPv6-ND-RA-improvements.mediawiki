@@ -1,56 +1,13 @@
-{| border=1
-|+ mapping of commits
-! bug ID
-! summary
-! RE-testing-0.99
-! RE-stable-0.99
-! master
-|-
-| 480
-| zebra: fix IPv6 RA wrt interface removal
-| b4405a1
-| 2894cdc
-| fb5174a
-|-
-| 665
-| zebra: include MTU option in RA on request
-| 0620363
-| 349772a
-| 6ae93c0
-|-
-|
-| zebra: fix output of IPv6 ND RA options
-| 04bedb0
-| 209530f
-| 6134b87
-|-
-|
-| zebra: justify some IPv6 ND RA timers wrt RFC
-| 4749015
-| c92f29e
-| d660f69
-|-
-|
-| zebra: clear host bits of ND RA prefix option
-| 88ee987
-| 5a7ce88
-| 6bb1273
-|-
-|
-| zebra: use prefix_ipv6 in rtadv_prefix
-| 3ac05c5
-| e93a0f6
-| aca43b6
-|-
-|
-| zebra: freshen RFC references in rtadv
-| 479288c
-| 286e180
-| 6eb0c5a
-|-
-|
-| zebra: justify rtadv VTY commands with arguments
-| a5ead89
-| c316fcd
-| 4afa50b
-|}
+== round 1 (in RE-0.99.17.7) ==
+<pre>
+master-PJ RE-stable-0.99 RE-testing-0.99 bug ID summary
+********* ************** *************** ****** *******
+fb5174a   2894cdc        b4405a1         480    zebra: fix IPv6 RA wrt interface removal
+6ae93c0   349772a        0620363         665    zebra: include MTU option in RA on request
+6134b87   209530f        04bedb0                zebra: fix output of IPv6 ND RA options
+d660f69   c92f29e        4749015                zebra: justify some IPv6 ND RA timers wrt RFC
+6bb1273   5a7ce88        88ee987                zebra: clear host bits of ND RA prefix option
+aca43b6   e93a0f6        3ac05c5                zebra: use prefix_ipv6 in rtadv_prefix
+6eb0c5a   286e180        479288c                zebra: freshen RFC references in rtadv
+4afa50b   c316fcd        a5ead89                zebra: justify rtadv VTY commands with arguments
+</pre>
