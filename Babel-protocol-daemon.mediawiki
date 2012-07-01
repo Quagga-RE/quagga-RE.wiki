@@ -101,4 +101,10 @@ RE-stable-0.99 RE-testing-0.99 summary
                b9c1e9a         implement IPv4 onlink nexthops
                7f450da         babeld: manage IPv4 routes using onlink nexthops
                ed6878e         babeld: minor tweaks to "show babel" commands.
+               a7adbd5         Remove allow_duplicates.
+               adef1bf         babeld: fix typo
+               34bb95c         babeld: Avoid microoptimisation in route_changed.
+               2215b19         babeld: Be slightly less agressive about sending requests in route_lost.
+               1563b67         babeld: implement babel rxcost command.
+               e5ab4f3         babeld: rename show babel database to show babel route.
 </pre>
