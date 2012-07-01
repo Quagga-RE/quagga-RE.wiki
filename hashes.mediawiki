@@ -93,4 +93,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                f2fdcb0         babeld: focus Rx packet structure/sizing checks
                3959bd1         babeld: setup authentication infrastructure
                5f97286         babeld: add packet authentication code
+               f0f71a9         babeld: add Digest Length field to HD TLV
 </pre>
