@@ -17,3 +17,17 @@ RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
 c17793c        52556c1         zebra: immediately send a router advertisement if RA config changed.
 </pre>
+== round 3 ==
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               82b5913         zebra: use IF_IPV6_STR and ND_STR for help strings
+               29c84df         zebra: move more ND RA code to rtadv.c
+               78893ad         zebra: move some rtadv code to helper functions
+               0215f9a         zebra: rename variable in rtadv_send_packet()
+               0345e9c         zebra: add "ipv6 nd" configuration node
+               18b7140         zebra: remove unused zebra_if.rtadv_enable
+               28317a9         zebra: use more help string macros
+               afd61b2         zebra: refine suppress-ra management 
+               8a613fb         zebra: implement connected prefixes for ND RA
+</pre>
