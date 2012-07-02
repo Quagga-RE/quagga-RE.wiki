@@ -89,25 +89,25 @@ a3c629e        ccb6ae5         babeld: use setsockopt_ipv6_tclass()
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
-               c824ce8         babeld: fix printing of inactive interface section
-               8fcdb4e         babeld: fix receiving of IPv4 routes from zebra
-               7d0a2ae         babeld: fix processing of "address delete" event
-               da50318         babeld: update message.c declarations
-               204fd42         babeld: fix some "show babel ..." command tree issues
-               4b218cb         fix ZAPI/zserv blackhole/reject route processing
-               696e01e         babeld: fix management of unreachable routes
-               671e45d         babeld: add a neighbor debug message
-               6b1232a         configure: exclude babeld from IPv4-only build
-               a0476fb         zebra: convert nexthop_types_desc[] for LOOKUP()
-               b9c1e9a         implement IPv4 onlink nexthops
-               7f450da         babeld: manage IPv4 routes using onlink nexthops
-               ed6878e         babeld: minor tweaks to "show babel" commands.
-               a7adbd5         Remove allow_duplicates.
-               adef1bf         babeld: fix typo
-               34bb95c         babeld: Avoid microoptimisation in route_changed.
-               2215b19         babeld: Be slightly less agressive about sending requests in route_lost.
-               1563b67         babeld: implement babel rxcost command.
-               e5ab4f3         babeld: rename show babel database to show babel route.
-               792418d         babeld: use manifest constants for default rxcost values.
-               16b96a9         babeld: include babel rxcost in write running-config.
+fad2ab7        c824ce8         babeld: fix printing of inactive interface section
+106e6b9        8fcdb4e         babeld: fix receiving of IPv4 routes from zebra
+6944717        7d0a2ae         babeld: fix processing of "address delete" event
+f1b3dd2        da50318         babeld: update message.c declarations
+717c1aa        204fd42         babeld: fix some "show babel ..." command tree issues
+0f5418c        4b218cb         fix ZAPI/zserv blackhole/reject route processing
+0760a36        696e01e         babeld: fix management of unreachable routes
+80015ce        671e45d         babeld: add a neighbor debug message
+bfb0536        6b1232a         configure: exclude babeld from IPv4-only build
+93aaa69        a0476fb         zebra: convert nexthop_types_desc[] for LOOKUP()
+fd6ced9        b9c1e9a         implement IPv4 onlink nexthops
+11c198d        7f450da         babeld: manage IPv4 routes using onlink nexthops
+b6bcbe7        ed6878e         babeld: minor tweaks to "show babel" commands.
+f850d25        a7adbd5         Remove allow_duplicates.
+9de7122        adef1bf         babeld: fix typo
+c394189        34bb95c         babeld: Avoid microoptimisation in route_changed.
+21e3144        2215b19         babeld: Be slightly less agressive about sending requests in route_lost.
+7f56b27        1563b67         babeld: implement babel rxcost command.
+dca26fe        e5ab4f3         babeld: rename show babel database to show babel route.
+e20a807        792418d         babeld: use manifest constants for default rxcost values.
+a5d8344        16b96a9         babeld: include babel rxcost in write running-config.
 </pre>
