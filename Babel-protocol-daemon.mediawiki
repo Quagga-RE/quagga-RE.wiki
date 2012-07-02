@@ -89,6 +89,7 @@ a3c629e        ccb6ae5         babeld: use setsockopt_ipv6_tclass()
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
+               c824ce8         babeld: fix printing of inactive interface section
                8fcdb4e         babeld: fix receiving of IPv4 routes from zebra
                7d0a2ae         babeld: fix processing of "address delete" event
                da50318         babeld: update message.c declarations
