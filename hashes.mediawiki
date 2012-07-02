@@ -95,4 +95,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                5f97286         babeld: add packet authentication code
                f0f71a9         babeld: add Digest Length field to HD TLV
                30c1e17         move hash details output to "show crypto" command
+               2ebed3b         babeld: comment default auth parameters
 </pre>
