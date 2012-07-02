@@ -76,7 +76,7 @@
 * [RFC3171: IANA guidelines for IPv4 multicast address assignments](http://tools.ietf.org/html/rfc3171)
 
 ## IPv6
-* [RFC2462: IPv6 Stateless Address Autoconfiguration](http://tools.ietf.org/html/rfc2462)
+* [RFC4862: IPv6 Stateless Address Autoconfiguration](http://tools.ietf.org/html/rfc4862)
 * [RFC4191: Default Router Preferences and More-Specific Routes](http://tools.ietf.org/html/rfc4191)
 * [RFC4584: Extension to Sockets API for Mobile IPv6](http://tools.ietf.org/html/rfc4584)
 * [RFC4861: Neighbor Discovery for IP version 6 (IPv6)](http://tools.ietf.org/html/rfc4861)
