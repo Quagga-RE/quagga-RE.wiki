@@ -107,4 +107,6 @@ RE-stable-0.99 RE-testing-0.99 summary
                2215b19         babeld: Be slightly less agressive about sending requests in route_lost.
                1563b67         babeld: implement babel rxcost command.
                e5ab4f3         babeld: rename show babel database to show babel route.
+               792418d         babeld: use manifest constants for default rxcost values.
+               16b96a9         babeld: include babel rxcost in write running-config.
 </pre>
