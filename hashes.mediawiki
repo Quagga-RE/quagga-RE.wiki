@@ -96,4 +96,5 @@ d224db6        5f97286         babeld: add packet authentication code
 ff9f21f        f0f71a9         babeld: add Digest Length field to HD TLV
 b81a22f        30c1e17         move hash details output to "show crypto" command
 14596fe        2ebed3b         babeld: comment default auth parameters
+               a792114         babeld: fix two debug conditions in babel_auth.c
 </pre>
