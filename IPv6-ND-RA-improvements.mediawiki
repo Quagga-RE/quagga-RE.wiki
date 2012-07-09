@@ -17,7 +17,7 @@ RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
 c17793c        52556c1         zebra: immediately send a router advertisement if RA config changed.
 </pre>
-== round 3 ==
+== round 3 (in RE-0.99.17.11) ==
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
