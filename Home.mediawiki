@@ -87,6 +87,14 @@ Some of the other improvements, which have no associated bug ID, are:
 * [http://www.kb.cert.org/vuls/id/962587 VU#962587]
 |-
 | RE-0.99.17.11
+| 2012-07-09
+|
+* [[Babel-protocol-daemon | Babel protocol daemon]] (round 4)
+* [[hashes | crypto hash improvements]] (ripd and babeld, rounds 1-5)
+* [[IPv6-ND-RA-improvements | IPv6 ND RA improvements]] (round 3)
+* more commits from master branch
+|-
+| RE-0.99.17.12
 | planned
 |
 * [[Babel-protocol-daemon | Babel protocol daemon]] (round 4)
