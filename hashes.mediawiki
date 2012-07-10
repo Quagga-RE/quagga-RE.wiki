@@ -1,4 +1,4 @@
-=== round 1: sockopt and ripd cleanups ===
+=== round 1: sockopt and ripd cleanups (in RE-0.99.17.11) ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -26,7 +26,7 @@ ccf4c3d        66fe0fd         ripd: split ripd.h declarations into more files
 f4bfdfc        0e11094         ripd: RIP_DEBUG_DETAIL did not mean anything
 7ae918e        e992d59         doc: update "ip rip authentication mode" block
 </pre>
-=== round 2: ripd refactoring ===
+=== round 2: ripd refactoring (in RE-0.99.17.11) ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -50,7 +50,7 @@ c5aca27        18a0bee         ripd: remove duplicate packet checks
 063cac0        a0ff995         ripd: treat Keyed-MD5 as a particular case of hash
 f7c7f7f        68b83c8         ripd: add Rx crypto sequence number handling
 </pre>
-=== round 3: ripd HMAC-SHA (RFC4822) implementation and post-implementation fixes ===
+=== round 3: ripd HMAC-SHA (RFC4822) implementation and post-implementation fixes (in RE-0.99.17.11) ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -70,7 +70,7 @@ df02b44        c46247c         lib: fix Rx key lookup procedure
 fdf176c        94ff243         lib: unify keychain memory management
 913f60e        eb80fd1         lib: add multi-key lookup functions
 </pre>
-=== round 4: ripd-independent crypto hash module ===
+=== round 4: ripd-independent crypto hash module (in RE-0.99.17.11) ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -85,7 +85,7 @@ e670e87        8859282         lib: make auth_str const in hash_make_keyed_md5()
 36f0f26        54ff8b6         ospfd: use crypto hash interface for Keyed-MD5
 3bd4bd6        c8b7061         lib: base hash_algo_byname() on hash_algo_cli_str[]
 </pre>
-=== round 5: Babel authentication ===
+=== round 5: Babel authentication (in RE-0.99.17.11) ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -97,4 +97,10 @@ ff9f21f        f0f71a9         babeld: add Digest Length field to HD TLV
 b81a22f        30c1e17         move hash details output to "show crypto" command
 14596fe        2ebed3b         babeld: comment default auth parameters
 6709478        a792114         babeld: fix two debug conditions in babel_auth.c
+</pre>
+=== round 6: Babel authentication ===
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+               aad731c         babeld: implement RxAuthReq interface parameter
 </pre>
