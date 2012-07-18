@@ -103,4 +103,5 @@ b81a22f        30c1e17         move hash details output to "show crypto" command
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
                aad731c         babeld: implement RxAuthReq interface parameter
+               99fa4f8         babeld: adjust BABEL_MAXAUTHSPACE for DLen
 </pre>
