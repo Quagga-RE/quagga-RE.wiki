@@ -122,4 +122,9 @@ RE-stable-0.99 RE-testing-0.99 summary
                323aa13         babeld: implement show babel route ADDR.
                42155d8         babeld: include distribute lists info in show running-config.
                fcc42fb         babeld: introduce struct babel_auth_stats
+               11fc0f4         babeld: fix incorrect return value of interface_config_write.
+               f638587         babeld: change default of split-horizon to depend on wired/wireless.
+               b30b947         babeld: fix confusion between interface and babel_interface.
+               c0e1f4d         doc: document "babel resend-interval".
+               f686715         babeld: add commands to configure radio diversity routing.
 </pre>
