@@ -104,4 +104,7 @@ RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
                aad731c         babeld: implement RxAuthReq interface parameter
                99fa4f8         babeld: adjust BABEL_MAXAUTHSPACE for DLen
+               78bcc6e         babeld: PC/TS number belongs to each interface
+               4621d54         babeld: add per-interface authentication statistics
+               db95138         babeld: implement additional stats counters
 </pre>
