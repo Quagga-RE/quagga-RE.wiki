@@ -127,4 +127,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                b30b947         babeld: fix confusion between interface and babel_interface.
                c0e1f4d         doc: document "babel resend-interval".
                f686715         babeld: add commands to configure radio diversity routing.
+               c70ba6b         doc: mention optional argument to "show babel int"
 </pre>
