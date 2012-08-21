@@ -111,4 +111,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                6acaf6f         Revert "babeld: add Digest Length field to HD TLV"
                d5699ad         babeld: make sort order of ESA deriving two-factor
                df115f0         babeld: lower MaxDigestsOut to 4
+               54d961c         babeld: update TLV names to those used in I-D
 </pre>
