@@ -102,14 +102,15 @@ b81a22f        30c1e17         move hash details output to "show crypto" command
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
-               aad731c         babeld: implement RxAuthReq interface parameter
+5127b90        fcc42fb         babeld: introduce struct babel_auth_stats
+a68e874        aad731c         babeld: implement RxAuthReq interface parameter
 (reverted)     99fa4f8         babeld: adjust BABEL_MAXAUTHSPACE for DLen
-               78bcc6e         babeld: PC/TS number belongs to each interface
-               4621d54         babeld: add per-interface authentication statistics
-               db95138         babeld: implement additional stats counters
-               e29eeae         Revert "babeld: adjust BABEL_MAXAUTHSPACE for DLen"
-               6acaf6f         Revert "babeld: add Digest Length field to HD TLV"
-               d5699ad         babeld: make sort order of ESA deriving two-factor
-               df115f0         babeld: lower MaxDigestsOut to 4
-               54d961c         babeld: update TLV names to those used in I-D
+6b2e989        78bcc6e         babeld: PC/TS number belongs to each interface
+6406c82        4621d54         babeld: add per-interface authentication statistics
+c162646        db95138         babeld: implement additional stats counters
+(N/A)          e29eeae         Revert "babeld: adjust BABEL_MAXAUTHSPACE for DLen"
+65798b5        6acaf6f         Revert "babeld: add Digest Length field to HD TLV"
+e0d7b23        d5699ad         babeld: make sort order of ESA deriving two-factor
+351940a        df115f0         babeld: lower MaxDigestsOut to 4
+7a3927f        54d961c         babeld: update TLV names to those used in I-D
 </pre>
