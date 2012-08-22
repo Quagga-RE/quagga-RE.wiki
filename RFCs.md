@@ -64,6 +64,7 @@
 
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
+* [draft: Babel HMAC Cryptographic Authentication](http://tools.ietf.org/html/draft-ovsienko-babel-hmac-authentication-00)
 
 ## Multicast
 * [RFC1112: Host extensions for ip multicasting](http://tools.ietf.org/html/rfc1112)
