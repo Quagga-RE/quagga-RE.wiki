@@ -35,4 +35,6 @@ e313fba        28317a9         zebra: use more help string macros
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
+               8a83593         zebra: fix struct rtadv memory type
+               78bcd77         zebra: make come rtadv function arguments const
 </pre>
