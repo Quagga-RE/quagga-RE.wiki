@@ -130,8 +130,8 @@ This branch is kept as an exact copy of the original master branch of the origin
 ** [[ospfd---redistribute-maximum-prefix-support | ospfd - redistribute maximum-prefix support]]
 ** [[RFC6106 | RFC6106 (RDNSS and DNSSL)]]
 
-== analysis of commits stored in Paul Jakma's version of Quagga ==
-** [[master-branch-between-b729294-and-0.99.18 | master branch between b729294 and 0.99.18]]
-** [[master-branch-between-0.99.18-and-0.99.19 | master branch between 0.99.18 and 0.99.19]]
-** [[master-branch-between-0.99.19-and-0.99.20 | master branch between 0.99.19 and 0.99.20]]
-** [[master-branch-between-0.99.20-and-0.99.21 | master branch between 0.99.20 and 0.99.21]]
+== Analysis of commits stored in Paul Jakma's version of Quagga ==
+* [[master-branch-between-b729294-and-0.99.18 | master branch between b729294 and 0.99.18]]
+* [[master-branch-between-0.99.18-and-0.99.19 | master branch between 0.99.18 and 0.99.19]]
+* [[master-branch-between-0.99.19-and-0.99.20 | master branch between 0.99.19 and 0.99.20]]
+* [[master-branch-between-0.99.20-and-0.99.21 | master branch between 0.99.20 and 0.99.21]]
