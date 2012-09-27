@@ -128,4 +128,7 @@ RE-stable-0.99 RE-testing-0.99 summary
                c0e1f4d         doc: document "babel resend-interval".
                f686715         babeld: add commands to configure radio diversity routing.
                c70ba6b         doc: mention optional argument to "show babel int"
+               812db45         babeld: code simplification for redistribution.
+               82b8cbe         lib: Make distribute.c accepts both v4 and v6.
+               a46d79f         babeld: fix all interfaces' filter issue.
 </pre>
