@@ -113,5 +113,5 @@ c162646        db95138         babeld: implement additional stats counters
 e0d7b23        d5699ad         babeld: make sort order of ESA deriving two-factor
 351940a        df115f0         babeld: lower MaxDigestsOut to 4
 7a3927f        54d961c         babeld: update TLV names to those used in I-D
-               ebbd3d2         doc: articulate Babel authentication implementation details
+0aef616        ebbd3d2         doc: articulate Babel authentication implementation details
 </pre>
