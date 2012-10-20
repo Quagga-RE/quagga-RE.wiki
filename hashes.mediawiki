@@ -115,3 +115,8 @@ e0d7b23        d5699ad         babeld: make sort order of ESA deriving two-facto
 7a3927f        54d961c         babeld: update TLV names to those used in I-D
 0aef616        ebbd3d2         doc: articulate Babel authentication implementation details
 </pre>
+===round 7: fixes to RFC4822 implementation===
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+</pre>
