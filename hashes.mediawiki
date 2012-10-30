@@ -115,8 +115,13 @@ e0d7b23        d5699ad         babeld: make sort order of ESA deriving two-facto
 7a3927f        54d961c         babeld: update TLV names to those used in I-D
 0aef616        ebbd3d2         doc: articulate Babel authentication implementation details
 </pre>
-===round 7: fixes to RFC4822 implementation===
+===round 7: assorted ripd fixes, including those to RFC4822 implementation===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
+               9e8d92a         make a variable local to a case block
+               e6e0bb1         perform bounds check in hash_make_keyed_md5()
+               2ff4393         ripd: fix indentation in rip_auth_write_trailer()
+               cedb7a5         lib: fix printf format warning in show_crypto()
+               4de297d         ripd: pad simple password properly
 </pre>
