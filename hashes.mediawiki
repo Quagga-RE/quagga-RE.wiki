@@ -128,4 +128,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                389d0b5         ripd: fail packet sending on missing auth key
                3737e09         ripd: remove authentication key length limit
                ef24336         ripd: implement RFC4822 authentication key compression
+               54edf5a         doc: fix HMAC acronym meaning
 </pre>
