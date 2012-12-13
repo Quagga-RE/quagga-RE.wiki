@@ -43,7 +43,6 @@
 * [RFC1772: Application of the border gateway protocol in the Internet](http://tools.ietf.org/html/rfc1772)
 * [RFC1773: Experience with the BGP-4 protocol](http://tools.ietf.org/html/rfc1773)
 * [RFC1774: BGP-4 protocol analysis](http://tools.ietf.org/html/rfc1774)
-* [RFC1966: BGP route reflection an alternative to full mesh IBGP](http://tools.ietf.org/html/rfc1966)
 * [RFC1997: BGP communities attribute](http://tools.ietf.org/html/rfc1997)
 * [RFC1998: An application of the BGP community attribute in multi-home routing](http://tools.ietf.org/html/rfc1998)
 * [RFC2270: using a dedicated AS for sites homed to a single provider](http://tools.ietf.org/html/rfc2270)
