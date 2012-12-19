@@ -51,7 +51,7 @@
 * [RFC4724: Graceful Restart Mechanism for BGP](http://tools.ietf.org/html/rfc4724)
 * [RFC4760: Multiprotocol Extensions for BGP-4](http://tools.ietf.org/html/rfc4760)
 * [RFC4360: BGP Extended Communities Attribute](http://tools.ietf.org/html/rfc4360)
-* [RFC4893: BGP Support for Four-octet AS Number Space](http://tools.ietf.org/html/rfc4893)
+* [RFC6793: BGP Support for Four-Octet Autonomous System (AS) Number Space](http://tools.ietf.org/html/rfc6793)
 * [RFC5291: Outbound Route Filtering Capability for BGP-4](http://tools.ietf.org/html/rfc5291)
 * [RFC2918: Route Refresh Capability for BGP-4](http://tools.ietf.org/html/rfc2918)
 * [RFC3107: Carrying Label Information in BGP-4](http://tools.ietf.org/html/rfc3107)
