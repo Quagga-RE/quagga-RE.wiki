@@ -116,6 +116,7 @@ a5d8344        16b96a9         babeld: include babel rxcost in write running-con
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
+               a792114         babeld: fix two debug conditions in babel_auth.c
                0812b91         lib: make the IPv6 address and prefix parser slightly more strict.
                234559d         babeld: implement show babel route A.B.C.D/M commands.
                776d929         babeld: fix missing case in babel_prefix_eq.
