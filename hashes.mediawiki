@@ -130,4 +130,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                ef24336         ripd: implement RFC4822 authentication key compression
                54edf5a         doc: fix HMAC acronym meaning
                9e38335         ripd: typo in verification of RIP command checks for version instead of command
+               351d488         add missing bits for "show crypto" command
 </pre>
