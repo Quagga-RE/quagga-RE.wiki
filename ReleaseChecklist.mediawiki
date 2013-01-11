@@ -25,4 +25,4 @@ quagga-0.99.12.changelog.txt quagga-0.99.12.tar.gz quagga-0.99.12.tar.gz.asc
 </pre>
 
 ==Upload the files==
-* to [https://github.com/Quagga-RE/quagga-RE/downloads GitHub download area]
+to the [https://github.com/Quagga-RE/downloads downloads repository]
