@@ -95,13 +95,10 @@ Some of the other improvements, which have no associated bug ID, are:
 * more commits from master branch
 |-
 | RE-0.99.17.12
-| planned
+| 2013-01-11
 |
 * [[Babel-protocol-daemon | Babel protocol daemon]] (round 5)
-* [[bgpd-Google-multipath | Google multipath BGP]]
-* Chris Hall patches
-* [[hashes | crypto hash improvements]] (ripd and babeld, round 6)
-* more commits from master branch
+* [[hashes | crypto hash improvements]] (rounds 6 and 7), including DoS fix by Martin Winter
 |}
 
 ==Fundamental purpose of branches==
