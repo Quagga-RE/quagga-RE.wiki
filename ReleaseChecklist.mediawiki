@@ -1,5 +1,6 @@
 (originally written by Paul Jakma for the old Quagga wiki)
 ==Get a good release together, and queue it up in git==
+* <tt>git checkout RE-stable-0.99</tt>
 * edit '''<tt>configure.ac</tt>''', bump the release number
 * do a '''<tt>make dist</tt>''', ensure it produces a '''<tt>quagga-<newrelease>.tar.gz</tt>''' (if this is a fresh cloned repository, '''<tt>./update-autotools && ./configure</tt>''' will do necessary initialization)
 * build test this new tarball (even if you've already tested the Quagga sources to your satisfication, preferably on multiple OSes): '''<tt>./configure && make all</tt>'''
