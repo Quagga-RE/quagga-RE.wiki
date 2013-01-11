@@ -98,7 +98,7 @@ b81a22f        30c1e17         move hash details output to "show crypto" command
 14596fe        2ebed3b         babeld: comment default auth parameters
 6709478        a792114         babeld: fix two debug conditions in babel_auth.c
 </pre>
-=== round 6: Babel authentication ===
+=== round 6: Babel authentication (in RE-0.99.17.12) ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
@@ -115,7 +115,7 @@ e0d7b23        d5699ad         babeld: make sort order of ESA deriving two-facto
 7a3927f        54d961c         babeld: update TLV names to those used in I-D
 0aef616        ebbd3d2         doc: articulate Babel authentication implementation details
 </pre>
-===round 7: assorted ripd fixes, including those to RFC4822 implementation===
+=== round 7: assorted ripd fixes, including those to RFC4822 implementation (in RE-0.99.17.12) ===
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
