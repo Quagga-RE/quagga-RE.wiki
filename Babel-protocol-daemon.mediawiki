@@ -134,7 +134,7 @@ f2cc9c9        b30b947         babeld: fix confusion between interface and babel
 fd7aaa3        a46d79f         babeld: fix all interfaces' filter issue.
 a8aa0d8        b59f7cb         babeld: use "func", not "&func" in timer setup
 </pre>
-== round 5 (in RE-0.99.17.13) ==
+== round 6 (in RE-0.99.17.13) ==
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
