@@ -25,4 +25,4 @@ quagga-0.99.12.changelog.txt quagga-0.99.12.tar.gz quagga-0.99.12.tar.gz.asc
 </pre>
 
 ==Upload the files==
-to the [https://github.com/Quagga-RE/downloads downloads repository]
+to [https://sourceforge.net/projects/quagga-re/files/ SourceForge FRS]
