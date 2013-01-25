@@ -8,4 +8,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                8df60d6         bgpd: log debug message before bgp_scan() actions
                be659cc         doc: update the list of BGP debugging commands
                381d991         bgpd: implement "debug bgp nexthop" command
+               99b8ede         bgpd: verify BGP nexthops' .rgate during each scan
 </pre>
