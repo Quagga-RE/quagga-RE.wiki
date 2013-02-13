@@ -132,3 +132,9 @@ aa7d571        54edf5a         doc: fix HMAC acronym meaning
 cf147e8        9e38335         ripd: typo in verification of RIP command checks for version instead of command
 9a60dfe        351d488         add missing bits for "show crypto" command
 </pre>
+
+=== round 8: more fixes to babeld ===
+<pre>
+RE-stable-0.99 RE-testing-0.99 summary
+************** *************** *******
+</pre>
