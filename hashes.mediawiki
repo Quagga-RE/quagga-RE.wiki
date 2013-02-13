@@ -137,4 +137,9 @@ cf147e8        9e38335         ripd: typo in verification of RIP command checks 
 <pre>
 RE-stable-0.99 RE-testing-0.99 summary
 ************** *************** *******
+               7912153         babeld: fix field name to "KeyID" (per spec)
+               0856189         babeld: factor ESA allocation code out
+               d705f1f         babeld: rename babel_esalist_new() for clarity
+               3daa79b         babeld: redo ESA deriving procedure for I-D rev 02
+               9d315c5         babeld: make babel_esa_item_exists() 2-place
 </pre>
