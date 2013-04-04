@@ -76,7 +76,7 @@
 * [RFC2588: IP multicast and firewalls](http://tools.ietf.org/html/rfc2588)
 * [RFC2991: Multipath issues in unicast and multicast next-hop selection](http://tools.ietf.org/html/rfc2991)
 * [RFC3170: IP multicast applications: challenges and solutions](http://tools.ietf.org/html/rfc3170)
-* [RFC3171: IANA guidelines for IPv4 multicast address assignments](http://tools.ietf.org/html/rfc3171)
+* [RFC5771: IANA Guidelines for IPv4 Multicast Address Assignments](http://tools.ietf.org/html/rfc5771)
 
 ## IPv6
 * [RFC4862: IPv6 Stateless Address Autoconfiguration](http://tools.ietf.org/html/rfc4862)
