@@ -16,13 +16,13 @@
 * [**RFC2328: OSPF version 2**](http://tools.ietf.org/html/rfc2328)
 * [RFC3101: The OSPF Not-So-Stubby Area (NSSA) Option](http://tools.ietf.org/html/rfc3101)
 * [RFC5250: The OSPF Opaque LSA option](http://tools.ietf.org/html/rfc5250)
-* [RFC3137: OSPF stub router advertisement](http://tools.ietf.org/html/rfc3137)
 * [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
 * [RFC5709: OSPFv2 HMAC-SHA Cryptographic Authentication](http://tools.ietf.org/html/rfc5709)
 * [RFC3623: Graceful OSPF Restart](http://tools.ietf.org/html/rfc3623)
 * [RFC6549: OSPFv2 Multi-Instance Extensions](http://tools.ietf.org/html/rfc6549)
 * [RFC6845: OSPF Hybrid Broadcast and Point-to-Multipoint Interface Type](http://tools.ietf.org/html/rfc6845)
 * [RFC6860: Hiding Transit-Only Networks in OSPF](http://tools.ietf.org/html/rfc6860)
+* [RFC6987: OSPF Stub Router Advertisement](http://tools.ietf.org/html/rfc6987)
 
 ## OSPF-3
 * [**RFC5340: OSPF for IPv6**](http://tools.ietf.org/html/rfc5340)
