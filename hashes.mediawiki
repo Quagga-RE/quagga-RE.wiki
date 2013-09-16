@@ -145,4 +145,5 @@ RE-stable-0.99 RE-testing-0.99 summary
                d9433bc         babeld: enable HMAC-SHA-1
                3e6fd94         babeld: redo TS/PC check procedure for I-D rev 04
                275205a         babeld: display RxAuthRequired in interface info
+               b5a233f         babeld: squelch two signedness compiler warnings
 </pre>
