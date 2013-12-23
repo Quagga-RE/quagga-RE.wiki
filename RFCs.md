@@ -26,8 +26,9 @@
 
 ## OSPF-3
 * [**RFC5340: OSPF for IPv6**](http://tools.ietf.org/html/rfc5340)
-* [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
 * [RFC5187: OSPFv3 Graceful Restart](http://tools.ietf.org/html/rfc5187)
+* [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
+* [RFC5838: Support of Address Families in OSPFv3](http://tools.ietf.org/html/rfc5838)
 * [RFC6506: Supporting Authentication Trailer for OSPFv3](http://tools.ietf.org/html/rfc6506)
 
 ## IS-IS
