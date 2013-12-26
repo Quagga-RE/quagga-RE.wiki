@@ -16,7 +16,9 @@
 * [**RFC2328: OSPF version 2**](http://tools.ietf.org/html/rfc2328)
 * [RFC3101: The OSPF Not-So-Stubby Area (NSSA) Option](http://tools.ietf.org/html/rfc3101)
 * [RFC3623: Graceful OSPF Restart](http://tools.ietf.org/html/rfc3623)
+* [RFC4970: Extensions to OSPF for Advertising Optional Router Capabilities](http://tools.ietf.org/html/rfc4970)
 * [RFC5250: The OSPF Opaque LSA option](http://tools.ietf.org/html/rfc5250)
+* [RFC5392: OSPF Extensions in Support of Inter-Autonomous System (AS) MPLS and GMPLS Traffic Engineering](http://tools.ietf.org/html/rfc5392)
 * [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
 * [RFC5709: OSPFv2 HMAC-SHA Cryptographic Authentication](http://tools.ietf.org/html/rfc5709)
 * [RFC6549: OSPFv2 Multi-Instance Extensions](http://tools.ietf.org/html/rfc6549)
@@ -25,8 +27,12 @@
 * [RFC6987: OSPF Stub Router Advertisement](http://tools.ietf.org/html/rfc6987)
 
 ## OSPF-3
+* [RFC4970: Extensions to OSPF for Advertising Optional Router Capabilities](http://tools.ietf.org/html/rfc4970)
 * [RFC5187: OSPFv3 Graceful Restart](http://tools.ietf.org/html/rfc5187)
+* [RFC5329: Traffic Engineering Extensions to OSPF Version 3](http://tools.ietf.org/html/rfc5329)
+* [RFC5392: OSPF Extensions in Support of Inter-Autonomous System (AS) MPLS and GMPLS Traffic Engineering](http://tools.ietf.org/html/rfc5392)
 * [**RFC5340: OSPF for IPv6**](http://tools.ietf.org/html/rfc5340)
+* [RFC5523: OSPFv3-Based Layer 1 VPN Auto-Discovery](http://tools.ietf.org/html/rfc5523)
 * [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
 * [RFC5838: Support of Address Families in OSPFv3](http://tools.ietf.org/html/rfc5838)
 * [RFC6506: Supporting Authentication Trailer for OSPFv3](http://tools.ietf.org/html/rfc6506)
