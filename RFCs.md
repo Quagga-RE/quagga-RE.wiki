@@ -36,6 +36,7 @@
 * [RFC5613: OSPF Link-Local Signalling](http://tools.ietf.org/html/rfc5613)
 * [RFC5838: Support of Address Families in OSPFv3](http://tools.ietf.org/html/rfc5838)
 * [RFC6506: Supporting Authentication Trailer for OSPFv3](http://tools.ietf.org/html/rfc6506)
+* [RFC7166: Supporting Authentication Trailer for OSPFv3](http://tools.ietf.org/html/rfc7166)
 * [IANA: OSPFv3 Authentication Trailer Options](http://www.iana.org/assignments/ospfv3-authentication-trailer-options/ospfv3-authentication-trailer-options.xhtml)
 * [IANA: OSPFv3 Parameters](http://www.iana.org/assignments/ospfv3-parameters/ospfv3-parameters.xhtml)
 
