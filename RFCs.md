@@ -80,6 +80,8 @@
 
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
+* [WIP: Extension Mechanism for the Babel Routing Protocol](http://tools.ietf.org/html/draft-chroboczek-babel-extension-mechanism)
+* [WIP: Source-specific Routing](http://tools.ietf.org/html/draft-boutier-homenet-source-specific-routing)
 * [WIP: Babel HMAC Cryptographic Authentication](http://tools.ietf.org/html/draft-ovsienko-babel-hmac-authentication)
 
 ## Multicast
