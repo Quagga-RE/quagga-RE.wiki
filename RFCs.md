@@ -83,7 +83,7 @@
 * [Babel parameters](http://www.pps.univ-paris-diderot.fr/~jch/software/babel/babel-tlv-registry.text)
 * [WIP: Extension Mechanism for the Babel Routing Protocol](http://tools.ietf.org/html/draft-chroboczek-babel-extension-mechanism)
 * [WIP: Source-specific Routing](http://tools.ietf.org/html/draft-boutier-homenet-source-specific-routing)
-* [WIP: Babel HMAC Cryptographic Authentication](http://tools.ietf.org/html/draft-ovsienko-babel-hmac-authentication)
+* [Babel Hashed Message Authentication Code (HMAC) Cryptographic Authentication](http://tools.ietf.org/html/rfc7298)
 
 ## Multicast
 * [RFC1112: Host extensions for ip multicasting](http://tools.ietf.org/html/rfc1112)
