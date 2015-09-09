@@ -81,7 +81,7 @@
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
 * [Babel parameters](http://www.pps.univ-paris-diderot.fr/~jch/software/babel/babel-tlv-registry.text)
-* [WIP: Extension Mechanism for the Babel Routing Protocol](http://tools.ietf.org/html/draft-chroboczek-babel-extension-mechanism)
+* [Extension Mechanism for the Babel Routing Protocol](http://tools.ietf.org/html/rfc7557)
 * [WIP: Source-specific Routing](http://tools.ietf.org/html/draft-boutier-homenet-source-specific-routing)
 * [Babel Hashed Message Authentication Code (HMAC) Cryptographic Authentication](http://tools.ietf.org/html/rfc7298)
 
