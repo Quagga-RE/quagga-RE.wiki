@@ -80,9 +80,11 @@
 
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
-* [Babel parameters](http://www.pps.univ-paris-diderot.fr/~jch/software/babel/babel-tlv-registry.text)
+* [Babel protocol parameters](http://www.iana.org/assignments/babel/babel.xhtml)
 * [Extension Mechanism for the Babel Routing Protocol](http://tools.ietf.org/html/rfc7557)
-* [WIP: Source-specific Routing](http://tools.ietf.org/html/draft-boutier-homenet-source-specific-routing)
+* [WIP: Source-Specific Routing in Babel](http://tools.ietf.org/html/draft-boutier-babel-source-specific)
+* [WIP: Diversity Routing for the Babel Routing Protocol](https://tools.ietf.org/html/draft-chroboczek-babel-diversity-routing)
+* [WIP: Delay-based Metric Extension for the Babel Routing Protocol](https://tools.ietf.org/html/draft-jonglez-babel-rtt-extension)
 * [Babel Hashed Message Authentication Code (HMAC) Cryptographic Authentication](http://tools.ietf.org/html/rfc7298)
 
 ## Multicast
