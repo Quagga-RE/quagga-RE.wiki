@@ -81,11 +81,11 @@
 ## Babel
 * [**RFC6126: The Babel Routing Protocol**](http://tools.ietf.org/html/rfc6126)
 * [Babel protocol parameters](http://www.iana.org/assignments/babel/babel.xhtml)
-* [Extension Mechanism for the Babel Routing Protocol](http://tools.ietf.org/html/rfc7557)
+* [RFC7557: Extension Mechanism for the Babel Routing Protocol](http://tools.ietf.org/html/rfc7557)
 * [WIP: Source-Specific Routing in Babel](http://tools.ietf.org/html/draft-boutier-babel-source-specific)
 * [WIP: Diversity Routing for the Babel Routing Protocol](https://tools.ietf.org/html/draft-chroboczek-babel-diversity-routing)
 * [WIP: Delay-based Metric Extension for the Babel Routing Protocol](https://tools.ietf.org/html/draft-jonglez-babel-rtt-extension)
-* [Babel Hashed Message Authentication Code (HMAC) Cryptographic Authentication](http://tools.ietf.org/html/rfc7298)
+* [RFC7298: Babel Hashed Message Authentication Code (HMAC) Cryptographic Authentication](http://tools.ietf.org/html/rfc7298)
 
 ## Multicast
 * [RFC1112: Host extensions for ip multicasting](http://tools.ietf.org/html/rfc1112)
