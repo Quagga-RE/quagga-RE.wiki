@@ -41,6 +41,7 @@
 * [RFC 5838: Support of Address Families in OSPFv3](http://tools.ietf.org/html/rfc5838)
 * [RFC 6506: Supporting Authentication Trailer for OSPFv3](http://tools.ietf.org/html/rfc6506)
 * [RFC 7166: Supporting Authentication Trailer for OSPFv3](http://tools.ietf.org/html/rfc7166)
+* [RFC 8362: OSPFv3 Link State Advertisement (LSA) Extensibility](http://tools.ietf.org/html/rfc8362)
 * [IANA: OSPFv3 Authentication Trailer Options](http://www.iana.org/assignments/ospfv3-authentication-trailer-options/ospfv3-authentication-trailer-options.xhtml)
 * [IANA: OSPFv3 Parameters](http://www.iana.org/assignments/ospfv3-parameters/ospfv3-parameters.xhtml)
 
